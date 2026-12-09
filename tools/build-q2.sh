@@ -44,7 +44,9 @@ runtime=("$Q2_LIBCXX/lib/libc++.a")
 if [ -f "$Q2_LIBCXX/lib/libc++abi.a" ]; then runtime+=("$Q2_LIBCXX/lib/libc++abi.a"); fi
 libs=("$SYSROOT/lib/libm.so.6" "$SYSROOT/lib/libpthread.so.0" "$SYSROOT/lib/libdl.so.2" "$SYSROOT/lib/libc.so.6" "$SYSROOT/lib/libgcc_s.so.1")
 if [ -f "$SYSROOT/lib/libatomic.so.1" ]; then libs+=("$SYSROOT/lib/libatomic.so.1"); fi
-ld.lld -m elf32ltsmip -shared --hash-style=sysv --gc-sections --no-undefined --eh-frame-hdr \
+# libc++ embeds dependent-library directives (notably pthread). Resolve them
+# exclusively against the firmware sysroot, never the host libraries.
+ld.lld -m elf32ltsmip --sysroot="$SYSROOT" -L"$SYSROOT/lib" -shared --hash-style=sysv --gc-sections --no-undefined --eh-frame-hdr \
   --version-script="$SRC/src/libretro_core/link.T" -s -o "$STAGE/ardens_libretro.so" \
   "$OUT/dso.o" --whole-archive "$OUT/core/ardens_libretro.a" --no-whole-archive \
   --start-group "${runtime[@]}" "${libs[@]}" --end-group

@@ -20,9 +20,11 @@ jobs:
           sudo apt-get install -y clang lld llvm cmake ninja-build gcc g++ make gawk bison flex python3 libasound2-dev squashfs-tools qemu-user zip unzip curl patchelf
       - name: Restore Q2 toolchain
         id: toolchain
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
-          path: ~/q2-toolchain
+          path: |
+            ~/q2-toolchain/sysroot
+            ~/q2-toolchain/libcxx
           key: q2-nan2008-1.9.9-llvm18-v1
       - name: Build firmware-matched toolchain
         if: steps.toolchain.outputs.cache-hit != 'true'
@@ -33,6 +35,14 @@ jobs:
       - name: Install portable ALSA headers
         run: |
           cp -a /usr/include/alsa "$HOME/q2-toolchain/sysroot/usr/include/"
+      - name: Cache completed firmware toolchain independently of emulator build
+        if: steps.toolchain.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            ~/q2-toolchain/sysroot
+            ~/q2-toolchain/libcxx
+          key: q2-nan2008-1.9.9-llvm18-v1
       - name: Cross-compile and package
         run: |
           SYSROOT="$HOME/q2-toolchain/sysroot" Q2_LIBCXX="$HOME/q2-toolchain/libcxx" JOBS=2 bash tools/build-q2.sh
