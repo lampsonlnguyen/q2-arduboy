@@ -49,6 +49,10 @@ ld.lld -m elf32ltsmip -shared --hash-style=sysv --gc-sections --no-undefined --e
   "$OUT/dso.o" --whole-archive "$OUT/core/ardens_libretro.a" --no-whole-archive \
   --start-group "${runtime[@]}" "${libs[@]}" --end-group
 LIBRETRO_INCLUDE="$SRC/src/libretro_core" sh "$ROOT/src/build.sh" "$STAGE/q2-arduboy"
+# The ELF interpreter is not a library dependency; avoid loader allocator interposition.
+if readelf -d "$STAGE/q2-arduboy" | grep NEEDED | grep -q ld-linux-mipsn8; then
+    patchelf --remove-needed ld-linux-mipsn8.so.1 "$STAGE/q2-arduboy"
+fi
 cp "$ROOT/package/.arduboy/q2app" "$STAGE/"
 cp "$ROOT/COPYING" "$STAGE/licenses/Q2-frontend-GPL-2.0.txt"
 cp "$ROOT/src/FONT-LICENSE" "$STAGE/licenses/font.txt"

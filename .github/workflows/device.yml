@@ -1,0 +1,87 @@
+name: Build Q2 card for EmuHub
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: arduboy-device-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  device:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clang lld llvm cmake ninja-build gcc g++ make gawk bison flex python3 libasound2-dev squashfs-tools qemu-user zip unzip curl patchelf
+      - name: Restore Q2 toolchain
+        id: toolchain
+        uses: actions/cache@v4
+        with:
+          path: ~/q2-toolchain
+          key: q2-nan2008-1.9.9-llvm18-v1
+      - name: Build firmware-matched toolchain
+        if: steps.toolchain.outputs.cache-hit != 'true'
+        run: |
+          curl -fsSL --retry 3 https://raw.githubusercontent.com/lampsonlnguyen/q2-pico8/5768d0d9501940a3711f7bd68bb2c1ee7f1ba66b/tools/make-q2-toolchain.sh -o /tmp/make-q2-toolchain.sh
+          curl -fsSL --retry 3 https://github.com/DiamondBond/q2-pod/releases/download/1.9.9/update.tar -o /tmp/q2-update.tar
+          bash /tmp/make-q2-toolchain.sh "$HOME/q2-toolchain" /tmp/q2-update.tar
+      - name: Install portable ALSA headers
+        run: |
+          cp -a /usr/include/alsa "$HOME/q2-toolchain/sysroot/usr/include/"
+      - name: Cross-compile and package
+        run: |
+          SYSROOT="$HOME/q2-toolchain/sysroot" Q2_LIBCXX="$HOME/q2-toolchain/libcxx" JOBS=2 bash tools/build-q2.sh
+      - name: Validate Q2 ELF ABI, package and real game under QEMU
+        run: |
+          set -eux
+          sysroot="$HOME/q2-toolchain/sysroot"
+          card=dist/card/.arduboy
+          for f in "$card/q2-arduboy" "$card/ardens_libretro.so"; do
+            readelf -h "$f" | grep -i nan2008
+            readelf -h "$f" | grep -i MIPS
+            if readelf -d "$f" | grep NEEDED | grep -E 'libstdc\+\+|libc\+\+|ld-linux-mipsn8'; then
+              echo "Unexpected runtime dependency in $f"; exit 1
+            fi
+          done
+          readelf -l "$card/q2-arduboy" | grep -F '/lib/ld-linux-mipsn8.so.1'
+          mkdir -p /tmp/q2-arduboy-smoke
+          timeout 180s qemu-mipsel -L "$sysroot" "$card/q2-arduboy" --smoke "$PWD/deps/Ardens/bench/ardugolf.hex" /tmp/q2-arduboy-smoke
+          unzip -tq dist/q2-arduboy.zip
+          unzip -p dist/q2-arduboy.zip .arduboy/q2app | grep -Fx 'name=Arduboy'
+          for member in q2app q2-arduboy ardens_libretro.so; do
+            unzip -Z1 dist/q2-arduboy.zip | grep -Fx ".arduboy/$member"
+          done
+          # EmuHub uses the release ZIP as its installation unit.
+          test "$(wc -c < dist/q2-arduboy.zip)" -lt 16777216
+      - uses: actions/upload-artifact@v4
+        with:
+          name: q2-arduboy-card
+          path: dist/q2-arduboy.zip
+          if-no-files-found: error
+  release:
+    needs: device
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: q2-arduboy-card
+          path: dist
+      - name: Publish EmuHub-compatible experimental release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          tag="v$(tr -d '\r\n' < VERSION)"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release $tag already exists"; exit 0
+          fi
+          gh release create "$tag" dist/q2-arduboy.zip --target "$GITHUB_SHA" --prerelease --title "Q2 Arduboy $tag" --notes "Experimental Q2 card package for EmuHub. MIPS/QEMU smoke test passed; physical Q2 gameplay, audio and speed are not yet validated."

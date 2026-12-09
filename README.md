@@ -47,7 +47,7 @@ See [Q2 PICO-8 toolchain reference](https://github.com/lampsonlnguyen/q2-pico8/b
 
 ## EmuHub integration
 
-The frontend accepts `Q2_ARDUBOY_DATA` (existing parent directory required) and `Q2_ARDUBOY_ROMS` (ROM library directory with existing parent). A future EmuHub catalog entry can route to `.emuhub/ROMs/arduboy` and retain the data/saves. No EmuHub changes are made until the device build is verified.
+EmuHub downloads the release ZIP from this repository and installs it in `.emuhub/emus/arduboy/`. The launcher passes `Q2_ARDUBOY_DATA={hub}/q2-arduboy` and `Q2_ARDUBOY_ROMS={hub}/ROMs/arduboy`. Saves and settings stay outside the installed binaries so uninstall and update leave them intact. The automated device workflow publishes an experimental prerelease only after MIPS/QEMU checks pass. Physical hardware testing remains required.
 
 ## Roadmap
 
