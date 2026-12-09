@@ -1,0 +1,21 @@
+name: Q2 Arduboy checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  host:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y build-essential cmake git libasound2-dev
+      - name: Validate build scripts
+        run: |
+          sh -n tools/fetch-core.sh
+          sh -n tools/build-host.sh
+          sh -n src/build.sh
+          bash -n tools/build-q2.sh
+      - name: Build upstream core and run real game smoke test
+        run: JOBS=2 sh tools/build-host.sh
