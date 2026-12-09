@@ -62,6 +62,11 @@ jobs:
           readelf -l "$card/q2-arduboy" | grep -F '/lib/ld-linux-mipsn8.so.1'
           mkdir -p /tmp/q2-arduboy-smoke
           timeout 180s qemu-mipsel -L "$sysroot" "$card/q2-arduboy" --smoke "$PWD/deps/Ardens/bench/ardugolf.hex" /tmp/q2-arduboy-smoke
+          # Exercise normal executable startup, first frame, and actual input,
+          # bypassing only the absent physical framebuffer device.
+          clang --target=mipsel-linux-gnu --sysroot="$sysroot" -march=mips32r2 -mabi=32 -mfp64 -mnan=2008 -mabs=2008 -G0 -fPIC -fno-unwind-tables -fno-asynchronous-unwind-tables -c test/q2-fbshim.c -o build/q2/fbshim.o
+          ld.lld -m elf32ltsmip -shared --no-undefined --hash-style=sysv -o build/q2/fbshim.so build/q2/fbshim.o "$sysroot/lib/libdl.so.2" "$sysroot/lib/libc.so.6"
+          python3 test/device-startup.py "$sysroot" "$card/q2-arduboy" build/q2/fbshim.so deps/Ardens/bench/ardugolf.hex
           unzip -tq dist/q2-arduboy.zip
           unzip -p dist/q2-arduboy.zip .arduboy/q2app | grep -Fx 'name=Arduboy'
           for member in q2app q2-arduboy; do
