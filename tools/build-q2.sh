@@ -32,25 +32,11 @@ cmake -S "$SRC" -B "$OUT/core" -DCMAKE_TOOLCHAIN_FILE="$OUT/toolchain.cmake" \
   -DARDENS_LIBRETRO=ON -DARDENS_SDL=OFF -DLIBRETRO_STATIC=ON \
   -DCMAKE_POSITION_INDEPENDENT_CODE=ON -DCMAKE_BUILD_TYPE=MinSizeRel
 cmake --build "$OUT/core" --target ardens_libretro -j"${JOBS:-2}"
-# Link the static archive as a DSO: the firmware loader runs C++ constructors.
-# crtbegin is intentionally not taken from the host compiler.
-cat > "$OUT/dso.c" <<'EOF'
-__attribute__((visibility("hidden"))) void *__dso_handle = &__dso_handle;
-extern void __cxa_finalize(void *);
-__attribute__((destructor)) static void finish(void) { __cxa_finalize(__dso_handle); }
-EOF
-clang --target=mipsel-linux-gnu --sysroot="$SYSROOT" -march=mips32r2 -mabi=32 -mfp64 -mnan=2008 -mabs=2008 -G0 -fPIC -c "$OUT/dso.c" -o "$OUT/dso.o"
-runtime=("$Q2_LIBCXX/lib/libc++.a")
-if [ -f "$Q2_LIBCXX/lib/libc++abi.a" ]; then runtime+=("$Q2_LIBCXX/lib/libc++abi.a"); fi
-libs=("$SYSROOT/lib/libm.so.6" "$SYSROOT/lib/libpthread.so.0" "$SYSROOT/lib/libdl.so.2" "$SYSROOT/lib/libc.so.6" "$SYSROOT/lib/libgcc_s.so.1")
-if [ -f "$SYSROOT/lib/libatomic.so.1" ]; then libs+=("$SYSROOT/lib/libatomic.so.1"); fi
-# libc++ embeds dependent-library directives (notably pthread). Resolve them
-# exclusively against the firmware sysroot, never the host libraries.
-ld.lld -m elf32ltsmip --sysroot="$SYSROOT" -L"$SYSROOT/lib" -shared --hash-style=sysv --gc-sections --no-undefined --eh-frame-hdr \
-  --version-script="$SRC/src/libretro_core/link.T" -s -o "$STAGE/ardens_libretro.so" \
-  "$OUT/dso.o" --whole-archive "$OUT/core/ardens_libretro.a" --no-whole-archive \
-  --start-group "${runtime[@]}" "${libs[@]}" --end-group
-LIBRETRO_INCLUDE="$SRC/src/libretro_core" sh "$ROOT/src/build.sh" "$STAGE/q2-arduboy"
+# The Q2 uses one native executable with a statically linked Ardens core.
+# Host builds retain dlopen so the unmodified upstream DSO is still tested.
+rm -f "$STAGE/ardens_libretro.so"
+LIBRETRO_INCLUDE="$SRC/src/libretro_core" ARDENS_ARCHIVE="$OUT/core/ardens_libretro.a" \
+  Q2_LIBCXX="$Q2_LIBCXX" sh "$ROOT/src/build.sh" "$STAGE/q2-arduboy"
 # The ELF interpreter is not a library dependency; avoid loader allocator interposition.
 if readelf -d "$STAGE/q2-arduboy" | grep NEEDED | grep -q ld-linux-mipsn8; then
     patchelf --remove-needed ld-linux-mipsn8.so.1 "$STAGE/q2-arduboy"
@@ -66,7 +52,7 @@ for d in miniz bitsery yyjson lzav; do
   done
 done
 readelf -h "$STAGE/q2-arduboy" | grep -i nan2008
-readelf -h "$STAGE/ardens_libretro.so" | grep -i nan2008
+readelf -h "$STAGE/q2-arduboy" | grep -E "Type:.*EXEC"
 readelf -l "$STAGE/q2-arduboy" | grep -F '/lib/ld-linux-mipsn8.so.1'
 mkdir -p "$ROOT/dist"
 rm -f "$ROOT/dist/q2-arduboy.zip"

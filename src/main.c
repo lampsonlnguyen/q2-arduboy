@@ -149,7 +149,9 @@ struct Core {
 };
 static struct Core arduboy;
 static const struct Core *core;
+#ifndef Q2_STATIC_CORE
 static void *arduboy_library;
+#endif
 static char app_dir[PATH_CAP];
 static unsigned cart_width = CART_WIDTH, cart_height = CART_HEIGHT;
 static unsigned smoke_audio_frames;
@@ -160,6 +162,12 @@ static enum RomType rom_type(const char *path) {
     return ext && (!strcasecmp(ext, ".hex") || !strcasecmp(ext, ".arduboy")) ? ROM_ARDUBOY : ROM_UNKNOWN;
 }
 static bool enable_arduboy(void) {
+#ifdef Q2_STATIC_CORE
+#define API_LINK(name) arduboy.name = &retro_##name;
+    CORE_API(API_LINK)
+#undef API_LINK
+    return true;
+#else
     if (arduboy_library) return true;
     char path[PATH_CAP];
     if (snprintf(path, sizeof path, "%s/ardens_libretro.so", app_dir) >= (int)sizeof path) return false;
@@ -173,6 +181,7 @@ static bool enable_arduboy(void) {
 #undef API_LOAD
     arduboy_library = handle;
     return true;
+#endif
 }
 static void initialize_core(const struct Core *selected);
 static void release_core(void) {
@@ -1305,7 +1314,9 @@ int main(int argc, char **argv) {
         int result = smoke_test(argv[2]);
         for (int i = 4; !result && i < argc; ++i) result = smoke_test(argv[i]);
         release_core();
+#ifndef Q2_STATIC_CORE
         if (arduboy_library) dlclose(arduboy_library);
+#endif
         return result;
     }
     if (!raw_buttons && !native_supported) status("Limited input: holding Up may exit");
@@ -1349,7 +1360,9 @@ int main(int argc, char **argv) {
         if (!advance || clock_ns() < next_frame) usleep(1000);
     }
     close_rom();
+#ifndef Q2_STATIC_CORE
     if (arduboy_library) dlclose(arduboy_library);
+#endif
     platform_close();
     fprintf(stderr, "Exited cleanly\n");
     return 0;

@@ -8,7 +8,7 @@ This is an initial source port, not a hardware-validated release.
 - Ardens Libretro core, MIT-licensed C++14, pinned to `5653e15d75e61ce748699bd8f3283deac52c829f`.
 - Q2 frontend in C, adapted from [q2-nes](https://github.com/lampsonlnguyen/q2-nes): native framebuffer rotation, GPIO and Q2 input socket, ALSA, library, pause menu and state slots. GPL-2.0-or-later.
 - XRGB8888 128x64 frames, 60 Hz emulation, aspect-preserving nearest-neighbor default display.
-- No SDL, RetroArch, Go, browser, or desktop GUI on device.
+- No SDL, RetroArch, Go, browser, or desktop GUI on device. Ardens is statically linked into the Q2 executable (the host test uses the upstream shared library).
 - Ardens handles persistent EEPROM and FX saves; frontend saves full states separately.
 
 ## Install and controls (after device build succeeds)

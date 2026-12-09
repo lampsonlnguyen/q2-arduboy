@@ -26,8 +26,7 @@
 
 /* glibc's MIPS __start: main, argc, argv, no init or fini, the loader's
  * rtld_fini, stack_end.
- * ponytail: no init, so .init_array (C++ or constructor attributes) does not
- * run; pass a function walking __init_array_start..end if one is ever needed. */
+ * The static core's main wrapper below runs .init_array before entering the app. */
 __asm__(".set noreorder\n.globl __start\n__start:\n"
         "lui $28, %hi(_gp)\naddiu $28, $28, %lo(_gp)\n"
         "move $31, $0\nlw $5, 0($29)\naddiu $6, $29, 4\n"
@@ -41,7 +40,29 @@ __asm__(".set noreorder\n.globl __start\n__start:\n"
  * gives it old-layout stdio FILEs, which crash exit() */
 const int _IO_stdin_used = 0x20001;
 
-void *__dso_handle = 0;
+void *__dso_handle __attribute__((visibility("hidden"))) = &__dso_handle;
+
+#ifdef Q2_STATIC_CORE
+/* glibc 2.28 startup above passes NULL init. The executable, unlike a DSO,
+ * therefore needs to invoke its own C++ static constructors explicitly.
+ * main runs after libc startup, so TLS, allocation and atexit are available. */
+typedef void (*init_fn)(void);
+extern init_fn __init_array_start[], __init_array_end[];
+extern init_fn __fini_array_start[], __fini_array_end[];
+extern int q2_app_main(int, char **);
+static void q2_fini(void)
+{
+    for (init_fn *p = __fini_array_end; p != __fini_array_start;)
+        (*--p)();
+}
+int main(int argc, char **argv)
+{
+    atexit(q2_fini);
+    for (init_fn *p = __init_array_start; p != __init_array_end; ++p)
+        (*p)();
+    return q2_app_main(argc, argv);
+}
+#endif
 
 int __cxa_atexit(void (*)(void *), void *, void *);
 int atexit(void (*f)(void))

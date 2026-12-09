@@ -51,19 +51,20 @@ jobs:
           set -eux
           sysroot="$HOME/q2-toolchain/sysroot"
           card=dist/card/.arduboy
-          for f in "$card/q2-arduboy" "$card/ardens_libretro.so"; do
+          for f in "$card/q2-arduboy"; do
             readelf -h "$f" | grep -i nan2008
             readelf -h "$f" | grep -i MIPS
             if readelf -d "$f" | grep NEEDED | grep -E 'libstdc\+\+|libc\+\+|ld-linux-mipsn8'; then
               echo "Unexpected runtime dependency in $f"; exit 1
             fi
           done
+          readelf -h "$card/q2-arduboy" | grep -E "Type:.*EXEC"
           readelf -l "$card/q2-arduboy" | grep -F '/lib/ld-linux-mipsn8.so.1'
           mkdir -p /tmp/q2-arduboy-smoke
           timeout 180s qemu-mipsel -L "$sysroot" "$card/q2-arduboy" --smoke "$PWD/deps/Ardens/bench/ardugolf.hex" /tmp/q2-arduboy-smoke
           unzip -tq dist/q2-arduboy.zip
           unzip -p dist/q2-arduboy.zip .arduboy/q2app | grep -Fx 'name=Arduboy'
-          for member in q2app q2-arduboy ardens_libretro.so; do
+          for member in q2app q2-arduboy; do
             unzip -Z1 dist/q2-arduboy.zip | grep -Fx ".arduboy/$member"
           done
           # EmuHub uses the release ZIP as its installation unit.
