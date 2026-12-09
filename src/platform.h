@@ -8,6 +8,7 @@ typedef struct { char kind, action; int x, y; } Event;
 extern volatile sig_atomic_t quitting;
 extern int raw_buttons;
 int platform_open(const char *device, const char *volume, int music);
+void platform_audio_start(void);
 void platform_audio_select(int route, int gain);
 void platform_audio_release(void);
 void platform_audio_set_rate(unsigned rate);

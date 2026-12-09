@@ -631,6 +631,7 @@ static bool load_rom(const char *path) {
     next_save = clock_ns() + 20000000000ull;
     set_screen(GAME);
     fprintf(stderr, "ROM loaded: %s (%.3f fps)\n", name, fps);
+    if (!smoke) platform_audio_start();
     return true;
 }
 static void launch_selected(void) {
@@ -1293,7 +1294,10 @@ int main(int argc, char **argv) {
     smoke = argc >= 4 && !strcmp(argv[1], "--smoke");
     if (smoke) data_dir = argv[3];
     else { const char *d = getenv("Q2_ARDUBOY_DATA"); if (d && *d) data_dir = d; }
-    if (!prepare_dirs()) return 1;
+    if (!prepare_dirs()) {
+        fprintf(stderr, "startup: cannot prepare Arduboy data/ROM directories (%s): %s\n", data_dir, strerror(errno));
+        return 1;
+    }
     if (!smoke) {
         log_launch();
         const char *bridge = getenv("Q2_BOY_AUDIO_BRIDGE");
@@ -1319,8 +1323,10 @@ int main(int argc, char **argv) {
 #endif
         return result;
     }
-    if (!raw_buttons && !native_supported) status("Limited input: holding Up may exit");
+    fprintf(stderr, "startup: scan ROMs at %s\n", rom_dir);
     scan_roms();
+    fprintf(stderr, "startup: %d ROMs found; drawing library\n", rom_count);
+    draw_ui();
     uint64_t next_frame = 0;
     while (!quitting) {
         Event e;

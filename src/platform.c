@@ -24,7 +24,10 @@ static size_t map_size;
 static uint32_t *map;
 static snd_pcm_t *pcm;
 static int jack, soft_volume = 100, attenuation = 100;
-static unsigned sample_rate = 65536;
+static unsigned sample_rate = 48000;
+static int under_hub, audio_allowed, audio_attempted, first_frame;
+static char audio_device[64], audio_volume[16];
+static const char *ready_path;
 volatile sig_atomic_t quitting;
 int raw_buttons;
 
@@ -96,6 +99,10 @@ int platform_open(const char *device, const char *volume, int music) {
     signal(SIGTERM, request_quit);
     signal(SIGINT, request_quit);
     struct fb_fix_screeninfo fixed;
+    under_hub = getenv("Q2_ARDUBOY_EMUHUB") != NULL ||
+                getenv("Q2_ARDUBOY_DATA") != NULL;
+    ready_path = getenv("Q2_ARDUBOY_READY");
+    fprintf(stderr, "startup: framebuffer (hub=%d)\n", under_hub);
     fb = open("/dev/fb0", O_RDWR | O_CLOEXEC);
     if (fb < 0 || ioctl(fb, FBIOGET_VSCREENINFO, &video) ||
         ioctl(fb, FBIOGET_FSCREENINFO, &fixed)) return 0;
@@ -110,15 +117,21 @@ int platform_open(const char *device, const char *volume, int music) {
     map = mmap(NULL, map_size, PROT_READ | PROT_WRITE, MAP_SHARED, fb, 0);
     if (map == MAP_FAILED) { map = NULL; return 0; }
 
+    fprintf(stderr, "startup: framebuffer %ux%u virtual %u stride %d yoffset %u\n",
+            video.xres, video.yres, video.yres_virtual, stride, original_y);
     struct sockaddr_un address = { .sun_family = AF_UNIX, .sun_path = INPUT_SOCKET };
     sock = socket(AF_UNIX, SOCK_DGRAM | SOCK_CLOEXEC | SOCK_NONBLOCK, 0);
     if (sock < 0) return 0;
     unlink(INPUT_SOCKET);
     if (bind(sock, (struct sockaddr *)&address, sizeof address)) return 0;
-    if (!music) open_audio(device, volume);
-    grab_buttons();
-    fprintf(stderr, "ALSA=%s GPIO=%s\n", pcm ? "open" : "unavailable",
-            raw_buttons ? "grabbed" : "using firmware fallback");
+    /* The launcher owns key routing. Grabbing md-gpio-keys here steals
+       Return from EmuHub and the firmware's recovery gesture. */
+    if (!under_hub) grab_buttons();
+    audio_allowed = !music && (!under_hub || (device && *device));
+    snprintf(audio_device, sizeof audio_device, "%s", device ? device : "");
+    snprintf(audio_volume, sizeof audio_volume, "%s", volume ? volume : "");
+    fprintf(stderr, "startup: input ready; GPIO=%s; ALSA deferred%s\n",
+            raw_buttons ? "grabbed" : "forwarded", audio_allowed ? "" : " (no audio grant)");
     return 1;
 }
 int platform_event(Event *e) {
@@ -148,7 +161,21 @@ static void display_frame(const uint32_t *pixels) {
         for (int y = 0; y < HEIGHT; ++y)
             page[x * stride + HEIGHT - 1 - y] = pixels[y * WIDTH + x];
     video.yoffset = back;
-    if (!ioctl(fb, FBIOPAN_DISPLAY, &video)) back = back ? 0 : WIDTH;
+    if (!ioctl(fb, FBIOPAN_DISPLAY, &video)) {
+        back = back ? 0 : WIDTH;
+        if (!first_frame) {
+            first_frame = 1;
+            fprintf(stderr, "startup: first frame presented\n");
+            if (ready_path && *ready_path) {
+                FILE *f = fopen(ready_path, "w");
+                if (f) { fputs("ready\n", f); fclose(f); }
+                else fprintf(stderr, "startup: ready marker failed: %s\n", strerror(errno));
+            }
+        }
+    } else if (!first_frame) {
+        fprintf(stderr, "startup: first page flip failed: %s\n", strerror(errno));
+        quitting = 1;
+    }
 }
 /* The panel's page flip can block on scanout. Higher fast-forward targets
  * use a newest-frame mailbox so the emulation thread can keep going. */
@@ -221,7 +248,7 @@ void platform_yield_to_player(void) {
 }
 void platform_resume_from_player(void) {
     if (fb >= 0 && !ioctl(fb, FBIOGET_VSCREENINFO, &video)) back = video.yoffset ? 0 : WIDTH;
-    if (keys < 0) grab_buttons();
+    if (keys < 0 && !under_hub) grab_buttons();
 }
 void platform_audio_release(void) {
     if (!pcm) return;
@@ -235,6 +262,12 @@ void platform_audio_select(int route, int gain) {
     snprintf(volume, sizeof volume, "%d", gain >= 0 && gain <= 100 ? gain : 100);
     platform_audio_release();
     open_audio(route == 1 ? "plug:bluealsa" : route >= 2 ? "usb" : "plughw:0,0", volume);
+}
+void platform_audio_start(void) {
+    if (audio_attempted || !audio_allowed || quitting) return;
+    audio_attempted = 1;
+    fprintf(stderr, "ALSA: opening on first game at %u Hz\n", sample_rate);
+    open_audio(audio_device, audio_volume);
 }
 void platform_audio_gain(int gain) {
     if (gain >= 0 && gain <= 100) soft_volume = gain;
@@ -284,6 +317,7 @@ void platform_close(void) {
     if (keys >= 0) close(keys);
     platform_audio_release();
     if (sock >= 0) { close(sock); unlink(INPUT_SOCKET); }
+    if (ready_path && *ready_path) unlink(ready_path);
     if (map) {
         video.yoffset = original_y;
         ioctl(fb, FBIOPAN_DISPLAY, &video);

@@ -58,3 +58,6 @@ EmuHub downloads the release ZIP from this repository and installs it in `.emuhu
 5. Publish a validated card ZIP.
 
 Sources: [Ardens](https://github.com/tiberiusbrown/Ardens), [Arduous](https://github.com/libretro/arduous), [TreeFrogUI Arduboy port](https://github.com/tzubertowski/TreeFrogUI/blob/main/cores.md), [Q2 NES](https://github.com/lampsonlnguyen/q2-nes).
+
+### Launch diagnostics (alpha2)
+EmuHub launches use forwarded input only; ALSA is deferred until a game loads and is skipped if EmuHub did not grant an audio device. The first successful framebuffer pan signals readiness to a compatible EmuHub launcher. The startup trace is in `.emuhub/q2-arduboy/q2-arduboy.log`. The old alpha1 device smoke test did not exercise real framebuffer/audio startup.
