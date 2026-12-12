@@ -568,8 +568,10 @@ static void scan_roms(void) {
     rom_count = 0;
     DIR *dir = opendir(rom_dir);
     if (!dir) return;
-    struct dirent *entry;
-    while ((entry = readdir(dir)) && rom_count < ROM_LIMIT) {
+    /* readdir64: the 32-bit readdir() stops with EOVERFLOW (an empty list)
+       when a filesystem reports 64-bit directory offsets or inode numbers. */
+    struct dirent64 *entry;
+    while ((entry = readdir64(dir)) && rom_count < ROM_LIMIT) {
         if (entry->d_name[0] == '.' || rom_type(entry->d_name) == ROM_UNKNOWN) continue;
         snprintf(roms[rom_count++], sizeof roms[0], "%s", entry->d_name);
     }
