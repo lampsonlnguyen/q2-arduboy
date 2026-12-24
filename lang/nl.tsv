@@ -1,0 +1,95 @@
+# Nederlands
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  dekking %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	Er ging iets mis. Probeer opnieuw
+Assign action	Assign action	Actie toewijzen
+Audio	Audio	Geluid
+Back	Back	Terug
+Back to emulator menu	Back to emulator menu	Terug
+Cancel	Cancel	Annuleren
+Centre	Centre	Midden
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Kies wat de knop doet
+Choose a game	Choose a game	Kies een game
+Choose next overlay	Choose next overlay	Volgende knop
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Kies de knoppen in het spel
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	Kopieer games naar: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	Laden mislukt: plek %02d
+Could not open this ROM	Could not open this ROM	Kan deze game niet openen
+Could not preserve the current game	Could not preserve the current game	Opslaan mislukt
+Could not save overlay settings	Could not save overlay settings	Opslaan mislukt
+Could not save slot %02d	Could not save slot %02d	Opslaan mislukt: plek %02d
+Crop to fill	Crop to fill	Bijsnijden
+Default controls restored	Default controls restored	Bediening hersteld
+Display and controls	Display and controls	Scherm en bediening
+Done	Done	Klaar
+Down	Down	Omlaag
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Sleep een knop of kies een optie
+Empty slot	Empty slot	Lege plek
+Emulator Menu	Emulator Menu	Menu
+Exit	Exit	Stoppen
+Exit to Q2-Pod	Exit to Q2-Pod	Terug naar Q2 Pod
+Fade +	Fade +	Dekking +
+Fade -	Fade -	Dekking -
+Fast-forward: Off	Fast-forward: Off	Vooruitspoelen: Uit
+Fast-forward: On	Fast-forward: On	Vooruitspoelen: Aan
+Game audio	Game audio	Spelgeluid
+Game audio (on)	Game audio (on)	Spelgeluid (aan)
+Game audio is selected	Game audio is selected	Spelgeluid
+Game volume +	Game volume +	Spelgeluid +
+Game volume -	Game volume -	Spelgeluid -
+Game volume: %d%%	Game volume: %d%%	Spelgeluid: %d%%
+Left	Left	Links
+Load	Load	Stand laden
+Load slot %02d?	Load slot %02d?	Stand laden: %02d?
+Load state	Load state	Stand laden
+Loaded slot %02d	Loaded slot %02d	Geladen: plek %02d
+Menu	Menu	Menu
+Move, resize, or fade buttons	Move, resize, or fade buttons	Knoppen verplaatsen
+Next	Next	Volgende
+Next page	Next page	Volgende
+Next slot	Next slot	Plek +
+Off	Off	Uit
+On	On	Aan
+Original aspect	Original aspect	Originele grootte
+Overwrite	Overwrite	Overschrijven
+Overwrite slot %02d?	Overwrite slot %02d?	Overschrijven: plek %02d?
+Physical buttons	Physical buttons	Knoppen
+Picture: %s	Picture: %s	Beeld: %s
+Play/Pause	Play/Pause	Afspelen/Pauze
+Previous	Previous	Vorige
+Previous game restarted after ROM error	Previous game restarted after ROM error	Kan deze game niet openen
+Previous page	Previous page	Vorige
+Previous slot	Previous slot	Plek -
+Q2 Now Playing	Q2 Now Playing	Huidig nummer
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Geluid niet beschikbaar
+Q2 audio request timed out	Q2 audio request timed out	Geluid niet beschikbaar
+Q2 music	Q2 music	Q2-muziek
+Q2 music (on)	Q2 music (on)	Q2-muziek (aan)
+Q2 music is selected	Q2 music is selected	Q2-muziek
+ROM library	ROM library	Bibliotheek
+Refresh	Refresh	Bibliotheek vernieuwen
+Reset controls	Reset controls	Bediening herstellen
+Resume	Resume	Hervatten
+Return	Return	Terug
+Right	Right	Rechts
+Save	Save	Opslaan
+Save state	Save state	Stand opslaan
+Save states	Save states	Opgeslagen standen
+Saved	Saved	Opgeslagen
+Saved to slot %02d	Saved to slot %02d	Opgeslagen: plek %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	Gebruik het wiel en Midden, of tik
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Gebruik het wiel en Midden, of tik
+Select	Select	Kiezen
+Size +	Size +	Grootte +
+Size -	Size -	Grootte -
+Slot %02d of %d	Slot %02d of %d	Plek %02d / %d
+Speed: %dx	Speed: %dx	Snelheid: %dx
+Stretch to fill	Stretch to fill	Uitrekken
+Switching output...	Switching output...	Wisselen...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	De opgeslagen stand wordt vervangen
+This slot is empty	This slot is empty	Lege plek
+Touch button	Touch button	Touchknoppen
+Touch buttons	Touch buttons	Touchknoppen
+Unassigned	Unassigned	Niet toegewezen
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Niet-opgeslagen voortgang gaat verloren
+Up	Up	Omhoog

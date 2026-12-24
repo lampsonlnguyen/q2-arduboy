@@ -1,0 +1,95 @@
+# العربية
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  العتامة %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	حدث خطأ. حاول ثانية
+Assign action	Assign action	تعيين إجراء
+Audio	Audio	الصوت
+Back	Back	رجوع
+Back to emulator menu	Back to emulator menu	رجوع
+Cancel	Cancel	إلغاء
+Centre	Centre	المركز
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	اختر وظيفة الزر
+Choose a game	Choose a game	اختر لعبة
+Choose next overlay	Choose next overlay	الزر التالي
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	اختر الأزرار الظاهرة في اللعب
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	انسخ الألعاب إلى: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	تعذر التحميل: خانة %02d
+Could not open this ROM	Could not open this ROM	تعذر فتح هذه اللعبة
+Could not preserve the current game	Could not preserve the current game	تعذر الحفظ
+Could not save overlay settings	Could not save overlay settings	تعذر الحفظ
+Could not save slot %02d	Could not save slot %02d	تعذر الحفظ: خانة %02d
+Crop to fill	Crop to fill	قص للملء
+Default controls restored	Default controls restored	أعيد ضبط التحكم
+Display and controls	Display and controls	العرض والتحكم
+Done	Done	تم
+Down	Down	أسفل
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	اسحب زرا أو اختر خيارا
+Empty slot	Empty slot	خانة فارغة
+Emulator Menu	Emulator Menu	القائمة
+Exit	Exit	خروج
+Exit to Q2-Pod	Exit to Q2-Pod	خروج إلى Q2 Pod
+Fade +	Fade +	العتامة +
+Fade -	Fade -	العتامة -
+Fast-forward: Off	Fast-forward: Off	تسريع: إيقاف
+Fast-forward: On	Fast-forward: On	تسريع: تشغيل
+Game audio	Game audio	صوت اللعبة
+Game audio (on)	Game audio (on)	صوت اللعبة (تشغيل)
+Game audio is selected	Game audio is selected	صوت اللعبة
+Game volume +	Game volume +	صوت اللعبة +
+Game volume -	Game volume -	صوت اللعبة -
+Game volume: %d%%	Game volume: %d%%	صوت اللعبة: %d%%
+Left	Left	اليسار
+Load	Load	تحميل الحالة
+Load slot %02d?	Load slot %02d?	تحميل الحالة: %02d?
+Load state	Load state	تحميل الحالة
+Loaded slot %02d	Loaded slot %02d	تم التحميل: خانة %02d
+Menu	Menu	القائمة
+Move, resize, or fade buttons	Move, resize, or fade buttons	نقل الأزرار أو تحجيمها
+Next	Next	التالي
+Next page	Next page	التالي
+Next slot	Next slot	خانة +
+Off	Off	إيقاف
+On	On	تشغيل
+Original aspect	Original aspect	الحجم الأصلي
+Overwrite	Overwrite	استبدال
+Overwrite slot %02d?	Overwrite slot %02d?	استبدال: خانة %02d?
+Physical buttons	Physical buttons	الأزرار
+Picture: %s	Picture: %s	الصورة: %s
+Play/Pause	Play/Pause	تشغيل/إيقاف مؤقت
+Previous	Previous	السابق
+Previous game restarted after ROM error	Previous game restarted after ROM error	تعذر فتح هذه اللعبة
+Previous page	Previous page	السابق
+Previous slot	Previous slot	خانة -
+Q2 Now Playing	Q2 Now Playing	قيد التشغيل
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	الصوت غير متاح
+Q2 audio request timed out	Q2 audio request timed out	الصوت غير متاح
+Q2 music	Q2 music	موسيقى Q2
+Q2 music (on)	Q2 music (on)	موسيقى Q2 (تشغيل)
+Q2 music is selected	Q2 music is selected	موسيقى Q2
+ROM library	ROM library	المكتبة
+Refresh	Refresh	تحديث المكتبة
+Reset controls	Reset controls	إعادة ضبط التحكم
+Resume	Resume	استئناف
+Return	Return	رجوع
+Right	Right	اليمين
+Save	Save	حفظ
+Save state	Save state	حفظ الحالة
+Save states	Save states	حالات الحفظ
+Saved	Saved	تم الحفظ
+Saved to slot %02d	Saved to slot %02d	تم الحفظ: خانة %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	استخدم العجلة والمركز أو المس
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	استخدم العجلة والمركز أو المس
+Select	Select	اختيار
+Size +	Size +	الحجم +
+Size -	Size -	الحجم -
+Slot %02d of %d	Slot %02d of %d	خانة %02d / %d
+Speed: %dx	Speed: %dx	السرعة: %dx
+Stretch to fill	Stretch to fill	تمديد للملء
+Switching output...	Switching output...	جار التبديل...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	سيتم استبدال الحالة المحفوظة
+This slot is empty	This slot is empty	خانة فارغة
+Touch button	Touch button	أزرار اللمس
+Touch buttons	Touch buttons	أزرار اللمس
+Unassigned	Unassigned	غير معين
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	سيضيع التقدم غير المحفوظ
+Up	Up	أعلى

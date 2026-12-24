@@ -1,0 +1,95 @@
+# Suomi
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  peittävyys %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	Jokin meni vikaan. Yritä uudelleen
+Assign action	Assign action	Määritä toiminto
+Audio	Audio	Ääni
+Back	Back	Takaisin
+Back to emulator menu	Back to emulator menu	Takaisin
+Cancel	Cancel	Peruuta
+Centre	Centre	Keski
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Valitse painikkeen toiminto
+Choose a game	Choose a game	Valitse peli
+Choose next overlay	Choose next overlay	Seuraava painike
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Valitse pelissä näkyvät painikkeet
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	Kopioi pelit kansioon: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	Lataus epäonnistui: paikka %02d
+Could not open this ROM	Could not open this ROM	Peliä ei voitu avata
+Could not preserve the current game	Could not preserve the current game	Tallennus epäonnistui
+Could not save overlay settings	Could not save overlay settings	Tallennus epäonnistui
+Could not save slot %02d	Could not save slot %02d	Tallennus epäonnistui: paikka %02d
+Crop to fill	Crop to fill	Rajaa täyteen
+Default controls restored	Default controls restored	Ohjaimet palautettu
+Display and controls	Display and controls	Näyttö ja ohjaimet
+Done	Done	Valmis
+Down	Down	Alas
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Vedä painiketta tai valitse
+Empty slot	Empty slot	Tyhjä paikka
+Emulator Menu	Emulator Menu	Valikko
+Exit	Exit	Lopeta
+Exit to Q2-Pod	Exit to Q2-Pod	Poistu Q2 Podiin
+Fade +	Fade +	Peitto +
+Fade -	Fade -	Peitto -
+Fast-forward: Off	Fast-forward: Off	Pikakelaus: Pois
+Fast-forward: On	Fast-forward: On	Pikakelaus: Päällä
+Game audio	Game audio	Pelin ääni
+Game audio (on)	Game audio (on)	Pelin ääni (päällä)
+Game audio is selected	Game audio is selected	Pelin ääni
+Game volume +	Game volume +	Pelin ääni +
+Game volume -	Game volume -	Pelin ääni -
+Game volume: %d%%	Game volume: %d%%	Pelin ääni: %d%%
+Left	Left	Vasen
+Load	Load	Lataa tila
+Load slot %02d?	Load slot %02d?	Lataa tila: %02d?
+Load state	Load state	Lataa tila
+Loaded slot %02d	Loaded slot %02d	Ladattu: paikka %02d
+Menu	Menu	Valikko
+Move, resize, or fade buttons	Move, resize, or fade buttons	Siirrä painikkeita
+Next	Next	Seuraava
+Next page	Next page	Seuraava
+Next slot	Next slot	Paikka +
+Off	Off	Pois
+On	On	Päällä
+Original aspect	Original aspect	Alkuperäinen koko
+Overwrite	Overwrite	Korvaa
+Overwrite slot %02d?	Overwrite slot %02d?	Korvaa: paikka %02d?
+Physical buttons	Physical buttons	Painikkeet
+Picture: %s	Picture: %s	Kuva: %s
+Play/Pause	Play/Pause	Toisto/Tauko
+Previous	Previous	Edellinen
+Previous game restarted after ROM error	Previous game restarted after ROM error	Peliä ei voitu avata
+Previous page	Previous page	Edellinen
+Previous slot	Previous slot	Paikka -
+Q2 Now Playing	Q2 Now Playing	Nyt soi
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Ääni ei ole käytettävissä
+Q2 audio request timed out	Q2 audio request timed out	Ääni ei ole käytettävissä
+Q2 music	Q2 music	Q2:n musiikki
+Q2 music (on)	Q2 music (on)	Q2:n musiikki (päällä)
+Q2 music is selected	Q2 music is selected	Q2:n musiikki
+ROM library	ROM library	Kirjasto
+Refresh	Refresh	Päivitä kirjasto
+Reset controls	Reset controls	Palauta ohjaimet
+Resume	Resume	Jatka
+Return	Return	Paluu
+Right	Right	Oikea
+Save	Save	Tallenna
+Save state	Save state	Tallenna tila
+Save states	Save states	Tilatallennukset
+Saved	Saved	Tallennettu
+Saved to slot %02d	Saved to slot %02d	Tallennettu: paikka %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	Käytä rullaa ja Keskeä tai napauta
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Käytä rullaa ja Keskeä tai napauta
+Select	Select	Valitse
+Size +	Size +	Koko +
+Size -	Size -	Koko -
+Slot %02d of %d	Slot %02d of %d	Paikka %02d / %d
+Speed: %dx	Speed: %dx	Nopeus: %dx
+Stretch to fill	Stretch to fill	Venytä täyteen
+Switching output...	Switching output...	Vaihdetaan...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Tallennettu tila korvataan
+This slot is empty	This slot is empty	Tyhjä paikka
+Touch button	Touch button	Kosketuspainikkeet
+Touch buttons	Touch buttons	Kosketuspainikkeet
+Unassigned	Unassigned	Ei määritetty
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Tallentamaton edistyminen katoaa
+Up	Up	Ylös

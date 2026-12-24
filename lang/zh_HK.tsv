@@ -1,0 +1,95 @@
+# 繁體中文
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  不透明度 %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	出錯了，請重試
+Assign action	Assign action	指定功能
+Audio	Audio	聲音
+Back	Back	返回
+Back to emulator menu	Back to emulator menu	返回
+Cancel	Cancel	取消
+Centre	Centre	中鍵
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	選擇按鍵的功能
+Choose a game	Choose a game	選擇遊戲
+Choose next overlay	Choose next overlay	下一個按鍵
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	選擇遊戲中顯示的按鍵
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	將遊戲複製到: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	無法讀取: 存檔位 %02d
+Could not open this ROM	Could not open this ROM	無法開啟此遊戲
+Could not preserve the current game	Could not preserve the current game	無法儲存
+Could not save overlay settings	Could not save overlay settings	無法儲存
+Could not save slot %02d	Could not save slot %02d	無法儲存: 存檔位 %02d
+Crop to fill	Crop to fill	裁剪填滿
+Default controls restored	Default controls restored	操作已重設
+Display and controls	Display and controls	顯示與操作
+Done	Done	完成
+Down	Down	下
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	拖曳按鍵或選擇選項
+Empty slot	Empty slot	空存檔位
+Emulator Menu	Emulator Menu	選單
+Exit	Exit	退出
+Exit to Q2-Pod	Exit to Q2-Pod	退出到 Q2 Pod
+Fade +	Fade +	濃度 +
+Fade -	Fade -	濃度 -
+Fast-forward: Off	Fast-forward: Off	快轉: 常亮
+Fast-forward: On	Fast-forward: On	快轉: 開啟
+Game audio	Game audio	遊戲聲音
+Game audio (on)	Game audio (on)	遊戲聲音 (開啟)
+Game audio is selected	Game audio is selected	遊戲聲音
+Game volume +	Game volume +	遊戲聲音 +
+Game volume -	Game volume -	遊戲聲音 -
+Game volume: %d%%	Game volume: %d%%	遊戲聲音: %d%%
+Left	Left	左聲道
+Load	Load	讀取進度
+Load slot %02d?	Load slot %02d?	讀取進度: %02d?
+Load state	Load state	讀取進度
+Loaded slot %02d	Loaded slot %02d	已讀取: 存檔位 %02d
+Menu	Menu	選單
+Move, resize, or fade buttons	Move, resize, or fade buttons	移動或縮放按鍵
+Next	Next	下一步
+Next page	Next page	下一步
+Next slot	Next slot	存檔位 +
+Off	Off	常亮
+On	On	開啟
+Original aspect	Original aspect	原始比例
+Overwrite	Overwrite	覆寫
+Overwrite slot %02d?	Overwrite slot %02d?	覆寫: 存檔位 %02d?
+Physical buttons	Physical buttons	按鍵
+Picture: %s	Picture: %s	畫面: %s
+Play/Pause	Play/Pause	播放/暫停
+Previous	Previous	上一頁
+Previous game restarted after ROM error	Previous game restarted after ROM error	無法開啟此遊戲
+Previous page	Previous page	上一頁
+Previous slot	Previous slot	存檔位 -
+Q2 Now Playing	Q2 Now Playing	正在播放
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	聲音無法使用
+Q2 audio request timed out	Q2 audio request timed out	聲音無法使用
+Q2 music	Q2 music	Q2 音樂
+Q2 music (on)	Q2 music (on)	Q2 音樂 (開啟)
+Q2 music is selected	Q2 music is selected	Q2 音樂
+ROM library	ROM library	曲庫
+Refresh	Refresh	重新整理遊戲庫
+Reset controls	Reset controls	重設操作
+Resume	Resume	繼續
+Return	Return	返回鍵
+Right	Right	右聲道
+Save	Save	儲存
+Save state	Save state	儲存進度
+Save states	Save states	即時存檔
+Saved	Saved	已儲存
+Saved to slot %02d	Saved to slot %02d	已儲存: 存檔位 %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	使用滾輪和中鍵，或輕觸
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	使用滾輪和中鍵，或輕觸
+Select	Select	選擇
+Size +	Size +	大小 +
+Size -	Size -	大小 -
+Slot %02d of %d	Slot %02d of %d	存檔位 %02d / %d
+Speed: %dx	Speed: %dx	速度: %dx
+Stretch to fill	Stretch to fill	拉伸填滿
+Switching output...	Switching output...	正在切換...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	已有進度將被取代
+This slot is empty	This slot is empty	空存檔位
+Touch button	Touch button	觸控按鍵
+Touch buttons	Touch buttons	觸控按鍵
+Unassigned	Unassigned	未指定
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	未儲存的進度將遺失
+Up	Up	上

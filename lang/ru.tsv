@@ -1,0 +1,95 @@
+# Русский
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  непрозрачность %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	Что-то пошло не так. Повторите
+Assign action	Assign action	Назначить действие
+Audio	Audio	Звук
+Back	Back	Назад
+Back to emulator menu	Back to emulator menu	Назад
+Cancel	Cancel	Отмена
+Centre	Centre	Центр
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Выберите действие кнопки
+Choose a game	Choose a game	Выберите игру
+Choose next overlay	Choose next overlay	Следующая кнопка
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Выберите кнопки для игры
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	Скопируйте игры в: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	Не удалось загрузить: слот %02d
+Could not open this ROM	Could not open this ROM	Не удалось открыть игру
+Could not preserve the current game	Could not preserve the current game	Не удалось сохранить
+Could not save overlay settings	Could not save overlay settings	Не удалось сохранить
+Could not save slot %02d	Could not save slot %02d	Не удалось сохранить: слот %02d
+Crop to fill	Crop to fill	Обрезать
+Default controls restored	Default controls restored	Управление сброшено
+Display and controls	Display and controls	Экран и управление
+Done	Done	Готово
+Down	Down	Вниз
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Перетащите кнопку или выберите
+Empty slot	Empty slot	Пустой слот
+Emulator Menu	Emulator Menu	Меню
+Exit	Exit	Выйти
+Exit to Q2-Pod	Exit to Q2-Pod	Выйти в Q2 Pod
+Fade +	Fade +	Непрозр. +
+Fade -	Fade -	Непрозр. -
+Fast-forward: Off	Fast-forward: Off	Ускорение: Выкл.
+Fast-forward: On	Fast-forward: On	Ускорение: Вкл.
+Game audio	Game audio	Звук игры
+Game audio (on)	Game audio (on)	Звук игры (вкл.)
+Game audio is selected	Game audio is selected	Звук игры
+Game volume +	Game volume +	Звук игры +
+Game volume -	Game volume -	Звук игры -
+Game volume: %d%%	Game volume: %d%%	Звук игры: %d%%
+Left	Left	Левый
+Load	Load	Загрузить состояние
+Load slot %02d?	Load slot %02d?	Загрузить состояние: %02d?
+Load state	Load state	Загрузить состояние
+Loaded slot %02d	Loaded slot %02d	Загружено: слот %02d
+Menu	Menu	Меню
+Move, resize, or fade buttons	Move, resize, or fade buttons	Переместить кнопки
+Next	Next	Далее
+Next page	Next page	Далее
+Next slot	Next slot	Слот +
+Off	Off	Выкл.
+On	On	Вкл.
+Original aspect	Original aspect	Исходный размер
+Overwrite	Overwrite	Перезаписать
+Overwrite slot %02d?	Overwrite slot %02d?	Перезаписать: слот %02d?
+Physical buttons	Physical buttons	Кнопки
+Picture: %s	Picture: %s	Картинка: %s
+Play/Pause	Play/Pause	Play/Pause
+Previous	Previous	Назад
+Previous game restarted after ROM error	Previous game restarted after ROM error	Не удалось открыть игру
+Previous page	Previous page	Назад
+Previous slot	Previous slot	Слот -
+Q2 Now Playing	Q2 Now Playing	Сейчас играет
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Звук недоступен
+Q2 audio request timed out	Q2 audio request timed out	Звук недоступен
+Q2 music	Q2 music	Музыка Q2
+Q2 music (on)	Q2 music (on)	Музыка Q2 (вкл.)
+Q2 music is selected	Q2 music is selected	Музыка Q2
+ROM library	ROM library	Библиотека
+Refresh	Refresh	Обновить библиотеку
+Reset controls	Reset controls	Сбросить управление
+Resume	Resume	Продолжить
+Return	Return	Назад
+Right	Right	Правый
+Save	Save	Сохранить
+Save state	Save state	Сохранить состояние
+Save states	Save states	Сохранённые состояния
+Saved	Saved	Сохранено
+Saved to slot %02d	Saved to slot %02d	Сохранено: слот %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	Колесо и Центр или касание
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Колесо и Центр или касание
+Select	Select	Выбрать
+Size +	Size +	Размер +
+Size -	Size -	Размер -
+Slot %02d of %d	Slot %02d of %d	Слот %02d / %d
+Speed: %dx	Speed: %dx	Скорость: %dx
+Stretch to fill	Stretch to fill	Растянуть
+Switching output...	Switching output...	Переключение...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Состояние будет заменено
+This slot is empty	This slot is empty	Пустой слот
+Touch button	Touch button	Сенсорные кнопки
+Touch buttons	Touch buttons	Сенсорные кнопки
+Unassigned	Unassigned	Не назначено
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Несохранённое будет потеряно
+Up	Up	Вверх

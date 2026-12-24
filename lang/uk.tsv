@@ -1,0 +1,95 @@
+# Українська
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  непрозорість %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	Щось пішло не так. Повторіть
+Assign action	Assign action	Призначити дію
+Audio	Audio	Звук
+Back	Back	Назад
+Back to emulator menu	Back to emulator menu	Назад
+Cancel	Cancel	Скасувати
+Centre	Centre	Центр
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Виберіть дію кнопки
+Choose a game	Choose a game	Виберіть гру
+Choose next overlay	Choose next overlay	Наступна кнопка
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Виберіть кнопки для гри
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	Скопіюйте ігри в: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	Не вдалося завантажити: слот %02d
+Could not open this ROM	Could not open this ROM	Не вдалося відкрити гру
+Could not preserve the current game	Could not preserve the current game	Не вдалося зберегти
+Could not save overlay settings	Could not save overlay settings	Не вдалося зберегти
+Could not save slot %02d	Could not save slot %02d	Не вдалося зберегти: слот %02d
+Crop to fill	Crop to fill	Обрізати
+Default controls restored	Default controls restored	Керування скинуто
+Display and controls	Display and controls	Екран і керування
+Done	Done	Готово
+Down	Down	Вниз
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Перетягніть кнопку або виберіть
+Empty slot	Empty slot	Порожній слот
+Emulator Menu	Emulator Menu	Меню
+Exit	Exit	Вийти
+Exit to Q2-Pod	Exit to Q2-Pod	Вийти в Q2 Pod
+Fade +	Fade +	Непрозор. +
+Fade -	Fade -	Непрозор. -
+Fast-forward: Off	Fast-forward: Off	Прискорення: Вимкнено
+Fast-forward: On	Fast-forward: On	Прискорення: Увімкнено
+Game audio	Game audio	Звук гри
+Game audio (on)	Game audio (on)	Звук гри (увімкнено)
+Game audio is selected	Game audio is selected	Звук гри
+Game volume +	Game volume +	Звук гри +
+Game volume -	Game volume -	Звук гри -
+Game volume: %d%%	Game volume: %d%%	Звук гри: %d%%
+Left	Left	Лівий
+Load	Load	Завантажити стан
+Load slot %02d?	Load slot %02d?	Завантажити стан: %02d?
+Load state	Load state	Завантажити стан
+Loaded slot %02d	Loaded slot %02d	Завантажено: слот %02d
+Menu	Menu	Меню
+Move, resize, or fade buttons	Move, resize, or fade buttons	Перемістити кнопки
+Next	Next	Далі
+Next page	Next page	Далі
+Next slot	Next slot	Слот +
+Off	Off	Вимкнено
+On	On	Увімкнено
+Original aspect	Original aspect	Вихідний розмір
+Overwrite	Overwrite	Перезаписати
+Overwrite slot %02d?	Overwrite slot %02d?	Перезаписати: слот %02d?
+Physical buttons	Physical buttons	Кнопки
+Picture: %s	Picture: %s	Зображення: %s
+Play/Pause	Play/Pause	Грати/Пауза
+Previous	Previous	Попередня
+Previous game restarted after ROM error	Previous game restarted after ROM error	Не вдалося відкрити гру
+Previous page	Previous page	Попередня
+Previous slot	Previous slot	Слот -
+Q2 Now Playing	Q2 Now Playing	Зараз грає
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Звук недоступний
+Q2 audio request timed out	Q2 audio request timed out	Звук недоступний
+Q2 music	Q2 music	Музика Q2
+Q2 music (on)	Q2 music (on)	Музика Q2 (увімкнено)
+Q2 music is selected	Q2 music is selected	Музика Q2
+ROM library	ROM library	Медіатека
+Refresh	Refresh	Оновити бібліотеку
+Reset controls	Reset controls	Скинути керування
+Resume	Resume	Продовжити
+Return	Return	Назад
+Right	Right	Правий
+Save	Save	Зберегти
+Save state	Save state	Зберегти стан
+Save states	Save states	Збережені стани
+Saved	Saved	Збережено
+Saved to slot %02d	Saved to slot %02d	Збережено: слот %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	Колесо і Центр або дотик
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Колесо і Центр або дотик
+Select	Select	Вибрати
+Size +	Size +	Розмір +
+Size -	Size -	Розмір -
+Slot %02d of %d	Slot %02d of %d	Слот %02d / %d
+Speed: %dx	Speed: %dx	Швидкість: %dx
+Stretch to fill	Stretch to fill	Розтягнути
+Switching output...	Switching output...	Перемикання...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Збережений стан буде замінено
+This slot is empty	This slot is empty	Порожній слот
+Touch button	Touch button	Сенсорні кнопки
+Touch buttons	Touch buttons	Сенсорні кнопки
+Unassigned	Unassigned	Не призначено
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Незбережене буде втрачено
+Up	Up	Вгору

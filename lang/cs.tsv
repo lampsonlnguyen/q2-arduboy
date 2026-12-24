@@ -1,0 +1,95 @@
+# Čeština
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  krytí %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	Něco se nepovedlo. Zkuste znovu
+Assign action	Assign action	Přiřadit akci
+Audio	Audio	Zvuk
+Back	Back	Zpět
+Back to emulator menu	Back to emulator menu	Zpět
+Cancel	Cancel	Zrušit
+Centre	Centre	Střed
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Vyberte, co tlačítko dělá
+Choose a game	Choose a game	Vyberte hru
+Choose next overlay	Choose next overlay	Další tlačítko
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Vyberte tlačítka zobrazená ve hře
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	Zkopírujte hry do: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	Nelze načíst: pozice %02d
+Could not open this ROM	Could not open this ROM	Hru nelze otevřít
+Could not preserve the current game	Could not preserve the current game	Nelze uložit
+Could not save overlay settings	Could not save overlay settings	Nelze uložit
+Could not save slot %02d	Could not save slot %02d	Nelze uložit: pozice %02d
+Crop to fill	Crop to fill	Oříznout
+Default controls restored	Default controls restored	Ovládání obnoveno
+Display and controls	Display and controls	Obraz a ovládání
+Done	Done	Hotovo
+Down	Down	Dolů
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Přetáhněte tlačítko nebo vyberte
+Empty slot	Empty slot	Prázdná pozice
+Emulator Menu	Emulator Menu	Nabídka
+Exit	Exit	Ukončit
+Exit to Q2-Pod	Exit to Q2-Pod	Zpět do Q2 Pod
+Fade +	Fade +	Krytí +
+Fade -	Fade -	Krytí -
+Fast-forward: Off	Fast-forward: Off	Zrychlení: Vyp.
+Fast-forward: On	Fast-forward: On	Zrychlení: Zap.
+Game audio	Game audio	Zvuk hry
+Game audio (on)	Game audio (on)	Zvuk hry (zap.)
+Game audio is selected	Game audio is selected	Zvuk hry
+Game volume +	Game volume +	Zvuk hry +
+Game volume -	Game volume -	Zvuk hry -
+Game volume: %d%%	Game volume: %d%%	Zvuk hry: %d%%
+Left	Left	Levý
+Load	Load	Načíst stav
+Load slot %02d?	Load slot %02d?	Načíst stav: %02d?
+Load state	Load state	Načíst stav
+Loaded slot %02d	Loaded slot %02d	Načteno: pozice %02d
+Menu	Menu	Nabídka
+Move, resize, or fade buttons	Move, resize, or fade buttons	Přesunout tlačítka
+Next	Next	Další
+Next page	Next page	Další
+Next slot	Next slot	Pozice +
+Off	Off	Vyp.
+On	On	Zap.
+Original aspect	Original aspect	Původní velikost
+Overwrite	Overwrite	Přepsat
+Overwrite slot %02d?	Overwrite slot %02d?	Přepsat: pozice %02d?
+Physical buttons	Physical buttons	Tlačítka
+Picture: %s	Picture: %s	Obraz: %s
+Play/Pause	Play/Pause	Přehrát/Pauza
+Previous	Previous	Předchozí
+Previous game restarted after ROM error	Previous game restarted after ROM error	Hru nelze otevřít
+Previous page	Previous page	Předchozí
+Previous slot	Previous slot	Pozice -
+Q2 Now Playing	Q2 Now Playing	Právě hraje
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Zvuk není dostupný
+Q2 audio request timed out	Q2 audio request timed out	Zvuk není dostupný
+Q2 music	Q2 music	Hudba Q2
+Q2 music (on)	Q2 music (on)	Hudba Q2 (zap.)
+Q2 music is selected	Q2 music is selected	Hudba Q2
+ROM library	ROM library	Knihovna
+Refresh	Refresh	Obnovit knihovnu
+Reset controls	Reset controls	Obnovit ovládání
+Resume	Resume	Pokračovat
+Return	Return	Zpět
+Right	Right	Pravý
+Save	Save	Uložit
+Save state	Save state	Uložit stav
+Save states	Save states	Uložené stavy
+Saved	Saved	Uloženo
+Saved to slot %02d	Saved to slot %02d	Uloženo: pozice %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	Použijte kolečko a Střed, nebo klepněte
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Použijte kolečko a Střed, nebo klepněte
+Select	Select	Vybrat
+Size +	Size +	Velikost +
+Size -	Size -	Velikost -
+Slot %02d of %d	Slot %02d of %d	Pozice %02d / %d
+Speed: %dx	Speed: %dx	Rychlost: %dx
+Stretch to fill	Stretch to fill	Roztáhnout
+Switching output...	Switching output...	Přepínání...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Uložený stav bude nahrazen
+This slot is empty	This slot is empty	Prázdná pozice
+Touch button	Touch button	Dotyková tlačítka
+Touch buttons	Touch buttons	Dotyková tlačítka
+Unassigned	Unassigned	Nepřiřazeno
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Neuložený postup se ztratí
+Up	Up	Nahoru

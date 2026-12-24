@@ -1,0 +1,95 @@
+# Français
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  opacité %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	Une erreur est survenue. Réessayez
+Assign action	Assign action	Attribuer une action
+Audio	Audio	Son
+Back	Back	Retour
+Back to emulator menu	Back to emulator menu	Retour
+Cancel	Cancel	Annuler
+Centre	Centre	Centre
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Choisissez l'action du bouton
+Choose a game	Choose a game	Choisissez un jeu
+Choose next overlay	Choose next overlay	Bouton suivant
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Choisissez les boutons visibles en jeu
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	Copiez les jeux dans: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	Chargement impossible: emplacement %02d
+Could not open this ROM	Could not open this ROM	Impossible d'ouvrir ce jeu
+Could not preserve the current game	Could not preserve the current game	Sauvegarde impossible
+Could not save overlay settings	Could not save overlay settings	Sauvegarde impossible
+Could not save slot %02d	Could not save slot %02d	Sauvegarde impossible: emplacement %02d
+Crop to fill	Crop to fill	Rogner
+Default controls restored	Default controls restored	Commandes réinitialisées
+Display and controls	Display and controls	Affichage et commandes
+Done	Done	Terminé
+Down	Down	Bas
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Glissez un bouton ou choisissez
+Empty slot	Empty slot	Emplacement vide
+Emulator Menu	Emulator Menu	Menu
+Exit	Exit	Quitter
+Exit to Q2-Pod	Exit to Q2-Pod	Quitter vers Q2 Pod
+Fade +	Fade +	Opacité +
+Fade -	Fade -	Opacité -
+Fast-forward: Off	Fast-forward: Off	Avance rapide: Désactivé
+Fast-forward: On	Fast-forward: On	Avance rapide: Activé
+Game audio	Game audio	Son du jeu
+Game audio (on)	Game audio (on)	Son du jeu (activé)
+Game audio is selected	Game audio is selected	Son du jeu
+Game volume +	Game volume +	Son du jeu +
+Game volume -	Game volume -	Son du jeu -
+Game volume: %d%%	Game volume: %d%%	Son du jeu: %d%%
+Left	Left	Gauche
+Load	Load	Charger l'état
+Load slot %02d?	Load slot %02d?	Charger l'état: %02d?
+Load state	Load state	Charger l'état
+Loaded slot %02d	Loaded slot %02d	Chargé: emplacement %02d
+Menu	Menu	Menu
+Move, resize, or fade buttons	Move, resize, or fade buttons	Déplacer les boutons
+Next	Next	Suivant
+Next page	Next page	Suivant
+Next slot	Next slot	Emplacement +
+Off	Off	Désactivé
+On	On	Activé
+Original aspect	Original aspect	Taille d'origine
+Overwrite	Overwrite	Écraser
+Overwrite slot %02d?	Overwrite slot %02d?	Écraser: emplacement %02d?
+Physical buttons	Physical buttons	Boutons
+Picture: %s	Picture: %s	Image: %s
+Play/Pause	Play/Pause	Lecture/Pause
+Previous	Previous	Précédent
+Previous game restarted after ROM error	Previous game restarted after ROM error	Impossible d'ouvrir ce jeu
+Previous page	Previous page	Précédent
+Previous slot	Previous slot	Emplacement -
+Q2 Now Playing	Q2 Now Playing	Lecture en cours
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Son indisponible
+Q2 audio request timed out	Q2 audio request timed out	Son indisponible
+Q2 music	Q2 music	Musique du Q2
+Q2 music (on)	Q2 music (on)	Musique du Q2 (activé)
+Q2 music is selected	Q2 music is selected	Musique du Q2
+ROM library	ROM library	Bibliothèque
+Refresh	Refresh	Actualiser
+Reset controls	Reset controls	Réinit. les commandes
+Resume	Resume	Reprendre
+Return	Return	Retour
+Right	Right	Droite
+Save	Save	Enregistrer
+Save state	Save state	Sauvegarder l'état
+Save states	Save states	États sauvegardés
+Saved	Saved	Sauvegardé
+Saved to slot %02d	Saved to slot %02d	Sauvegardé: emplacement %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	Utilisez la molette et Centre, ou touchez
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Utilisez la molette et Centre, ou touchez
+Select	Select	Choisir
+Size +	Size +	Taille +
+Size -	Size -	Taille -
+Slot %02d of %d	Slot %02d of %d	Emplacement %02d / %d
+Speed: %dx	Speed: %dx	Vitesse: %dx
+Stretch to fill	Stretch to fill	Étirer
+Switching output...	Switching output...	Changement...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	L'état sauvegardé sera remplacé
+This slot is empty	This slot is empty	Emplacement vide
+Touch button	Touch button	Boutons tactiles
+Touch buttons	Touch buttons	Boutons tactiles
+Unassigned	Unassigned	Non attribué
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	La progression non sauvegardée sera perdue
+Up	Up	Haut

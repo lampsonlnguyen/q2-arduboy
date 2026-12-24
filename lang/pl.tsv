@@ -1,0 +1,95 @@
+# Polski
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  krycie %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	Coś poszło nie tak. Spróbuj ponownie
+Assign action	Assign action	Przypisz akcję
+Audio	Audio	Dźwięk
+Back	Back	Wstecz
+Back to emulator menu	Back to emulator menu	Wstecz
+Cancel	Cancel	Anuluj
+Centre	Centre	Środek
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Wybierz działanie przycisku
+Choose a game	Choose a game	Wybierz grę
+Choose next overlay	Choose next overlay	Następny przycisk
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Wybierz przyciski widoczne w grze
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	Skopiuj gry do: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	Nie udało się wczytać: miejsce %02d
+Could not open this ROM	Could not open this ROM	Nie można otworzyć gry
+Could not preserve the current game	Could not preserve the current game	Nie udało się zapisać
+Could not save overlay settings	Could not save overlay settings	Nie udało się zapisać
+Could not save slot %02d	Could not save slot %02d	Nie udało się zapisać: miejsce %02d
+Crop to fill	Crop to fill	Przytnij
+Default controls restored	Default controls restored	Sterowanie zresetowane
+Display and controls	Display and controls	Ekran i sterowanie
+Done	Done	Gotowe
+Down	Down	W dół
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Przeciągnij przycisk lub wybierz
+Empty slot	Empty slot	Puste miejsce
+Emulator Menu	Emulator Menu	Menu
+Exit	Exit	Wyjdź
+Exit to Q2-Pod	Exit to Q2-Pod	Wyjdź do Q2 Pod
+Fade +	Fade +	Krycie +
+Fade -	Fade -	Krycie -
+Fast-forward: Off	Fast-forward: Off	Przyspieszanie: Wył.
+Fast-forward: On	Fast-forward: On	Przyspieszanie: Wł.
+Game audio	Game audio	Dźwięk gry
+Game audio (on)	Game audio (on)	Dźwięk gry (wł.)
+Game audio is selected	Game audio is selected	Dźwięk gry
+Game volume +	Game volume +	Dźwięk gry +
+Game volume -	Game volume -	Dźwięk gry -
+Game volume: %d%%	Game volume: %d%%	Dźwięk gry: %d%%
+Left	Left	Lewy
+Load	Load	Wczytaj stan
+Load slot %02d?	Load slot %02d?	Wczytaj stan: %02d?
+Load state	Load state	Wczytaj stan
+Loaded slot %02d	Loaded slot %02d	Wczytano: miejsce %02d
+Menu	Menu	Menu
+Move, resize, or fade buttons	Move, resize, or fade buttons	Przesuń przyciski
+Next	Next	Dalej
+Next page	Next page	Dalej
+Next slot	Next slot	Miejsce +
+Off	Off	Wył.
+On	On	Wł.
+Original aspect	Original aspect	Oryginalny rozmiar
+Overwrite	Overwrite	Nadpisz
+Overwrite slot %02d?	Overwrite slot %02d?	Nadpisz: miejsce %02d?
+Physical buttons	Physical buttons	Przyciski
+Picture: %s	Picture: %s	Obraz: %s
+Play/Pause	Play/Pause	Odtwarzanie/Pauza
+Previous	Previous	Poprzednia
+Previous game restarted after ROM error	Previous game restarted after ROM error	Nie można otworzyć gry
+Previous page	Previous page	Poprzednia
+Previous slot	Previous slot	Miejsce -
+Q2 Now Playing	Q2 Now Playing	Odtwarzane
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Dźwięk niedostępny
+Q2 audio request timed out	Q2 audio request timed out	Dźwięk niedostępny
+Q2 music	Q2 music	Muzyka Q2
+Q2 music (on)	Q2 music (on)	Muzyka Q2 (wł.)
+Q2 music is selected	Q2 music is selected	Muzyka Q2
+ROM library	ROM library	Biblioteka
+Refresh	Refresh	Odśwież bibliotekę
+Reset controls	Reset controls	Resetuj sterowanie
+Resume	Resume	Wznów
+Return	Return	Wstecz
+Right	Right	Prawy
+Save	Save	Zapisz
+Save state	Save state	Zapisz stan
+Save states	Save states	Zapisane stany
+Saved	Saved	Zapisano
+Saved to slot %02d	Saved to slot %02d	Zapisano: miejsce %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	Użyj kółka i Środka lub dotknij
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Użyj kółka i Środka lub dotknij
+Select	Select	Wybierz
+Size +	Size +	Rozmiar +
+Size -	Size -	Rozmiar -
+Slot %02d of %d	Slot %02d of %d	Miejsce %02d / %d
+Speed: %dx	Speed: %dx	Prędkość: %dx
+Stretch to fill	Stretch to fill	Rozciągnij
+Switching output...	Switching output...	Przełączanie...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Zapisany stan zostanie zastąpiony
+This slot is empty	This slot is empty	Puste miejsce
+Touch button	Touch button	Przyciski dotykowe
+Touch buttons	Touch buttons	Przyciski dotykowe
+Unassigned	Unassigned	Nieprzypisany
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Niezapisany postęp przepadnie
+Up	Up	W górę

@@ -1,0 +1,95 @@
+# Magyar
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  átlátszatlanság %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	Hiba történt. Próbálja újra
+Assign action	Assign action	Művelet megadása
+Audio	Audio	Hang
+Back	Back	Vissza
+Back to emulator menu	Back to emulator menu	Vissza
+Cancel	Cancel	Mégse
+Centre	Centre	Közép
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Válassza ki a gomb műveletét
+Choose a game	Choose a game	Válasszon játékot
+Choose next overlay	Choose next overlay	Következő gomb
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Válassza ki a játék gombjait
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	Másolja a játékokat ide: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	Nem sikerült betölteni: hely %02d
+Could not open this ROM	Could not open this ROM	A játék nem nyitható meg
+Could not preserve the current game	Could not preserve the current game	Nem sikerült menteni
+Could not save overlay settings	Could not save overlay settings	Nem sikerült menteni
+Could not save slot %02d	Could not save slot %02d	Nem sikerült menteni: hely %02d
+Crop to fill	Crop to fill	Vágás kitöltésre
+Default controls restored	Default controls restored	Vezérlés visszaállítva
+Display and controls	Display and controls	Kijelző és vezérlés
+Done	Done	Kész
+Down	Down	Le
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Húzzon egy gombot vagy válasszon
+Empty slot	Empty slot	Üres hely
+Emulator Menu	Emulator Menu	Menü
+Exit	Exit	Kilépés
+Exit to Q2-Pod	Exit to Q2-Pod	Kilépés a Q2 Podba
+Fade +	Fade +	Fedés +
+Fade -	Fade -	Fedés -
+Fast-forward: Off	Fast-forward: Off	Gyorsítás: Ki
+Fast-forward: On	Fast-forward: On	Gyorsítás: Be
+Game audio	Game audio	Játék hangja
+Game audio (on)	Game audio (on)	Játék hangja (be)
+Game audio is selected	Game audio is selected	Játék hangja
+Game volume +	Game volume +	Játék hangja +
+Game volume -	Game volume -	Játék hangja -
+Game volume: %d%%	Game volume: %d%%	Játék hangja: %d%%
+Left	Left	Bal
+Load	Load	Állás betöltése
+Load slot %02d?	Load slot %02d?	Állás betöltése: %02d?
+Load state	Load state	Állás betöltése
+Loaded slot %02d	Loaded slot %02d	Betöltve: hely %02d
+Menu	Menu	Menü
+Move, resize, or fade buttons	Move, resize, or fade buttons	Gombok mozgatása
+Next	Next	Következő
+Next page	Next page	Következő
+Next slot	Next slot	Hely +
+Off	Off	Ki
+On	On	Be
+Original aspect	Original aspect	Eredeti méret
+Overwrite	Overwrite	Felülírás
+Overwrite slot %02d?	Overwrite slot %02d?	Felülírás: hely %02d?
+Physical buttons	Physical buttons	Gombok
+Picture: %s	Picture: %s	Kép: %s
+Play/Pause	Play/Pause	Lejátszás/Szünet
+Previous	Previous	Előző
+Previous game restarted after ROM error	Previous game restarted after ROM error	A játék nem nyitható meg
+Previous page	Previous page	Előző
+Previous slot	Previous slot	Hely -
+Q2 Now Playing	Q2 Now Playing	Most szól
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	A hang nem érhető el
+Q2 audio request timed out	Q2 audio request timed out	A hang nem érhető el
+Q2 music	Q2 music	Q2 zene
+Q2 music (on)	Q2 music (on)	Q2 zene (be)
+Q2 music is selected	Q2 music is selected	Q2 zene
+ROM library	ROM library	Könyvtár
+Refresh	Refresh	Könyvtár frissítése
+Reset controls	Reset controls	Vezérlés visszaállítása
+Resume	Resume	Folytatás
+Return	Return	Vissza
+Right	Right	Jobb
+Save	Save	Mentés
+Save state	Save state	Állás mentése
+Save states	Save states	Mentett állások
+Saved	Saved	Mentve
+Saved to slot %02d	Saved to slot %02d	Mentve: hely %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	Használja a kereket és a Középet
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Használja a kereket és a Középet
+Select	Select	Választ
+Size +	Size +	Méret +
+Size -	Size -	Méret -
+Slot %02d of %d	Slot %02d of %d	Hely %02d / %d
+Speed: %dx	Speed: %dx	Sebesség: %dx
+Stretch to fill	Stretch to fill	Nyújtás kitöltésre
+Switching output...	Switching output...	Váltás...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	A mentett állás lecserélődik
+This slot is empty	This slot is empty	Üres hely
+Touch button	Touch button	Érintőgombok
+Touch buttons	Touch buttons	Érintőgombok
+Unassigned	Unassigned	Nincs megadva
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	A nem mentett haladás elvész
+Up	Up	Fel

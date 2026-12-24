@@ -1,0 +1,95 @@
+# Español
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  opacidad %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	Algo ha fallado. Inténtalo otra vez
+Assign action	Assign action	Asignar acción
+Audio	Audio	Sonido
+Back	Back	Atrás
+Back to emulator menu	Back to emulator menu	Atrás
+Cancel	Cancel	Cancelar
+Centre	Centre	Centro
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Elige qué hace el botón
+Choose a game	Choose a game	Elige un juego
+Choose next overlay	Choose next overlay	Botón siguiente
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Elige los botones visibles al jugar
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	Copia los juegos en: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	No se pudo cargar: ranura %02d
+Could not open this ROM	Could not open this ROM	No se pudo abrir el juego
+Could not preserve the current game	Could not preserve the current game	No se pudo guardar
+Could not save overlay settings	Could not save overlay settings	No se pudo guardar
+Could not save slot %02d	Could not save slot %02d	No se pudo guardar: ranura %02d
+Crop to fill	Crop to fill	Recortar
+Default controls restored	Default controls restored	Controles restablecidos
+Display and controls	Display and controls	Pantalla y controles
+Done	Done	Hecho
+Down	Down	Abajo
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Arrastra un botón o elige una opción
+Empty slot	Empty slot	Ranura vacía
+Emulator Menu	Emulator Menu	Menú
+Exit	Exit	Salir
+Exit to Q2-Pod	Exit to Q2-Pod	Salir a Q2 Pod
+Fade +	Fade +	Opac. +
+Fade -	Fade -	Opac. -
+Fast-forward: Off	Fast-forward: Off	Avance rápido: Desactivado
+Fast-forward: On	Fast-forward: On	Avance rápido: Activado
+Game audio	Game audio	Sonido del juego
+Game audio (on)	Game audio (on)	Sonido del juego (activado)
+Game audio is selected	Game audio is selected	Sonido del juego
+Game volume +	Game volume +	Sonido del juego +
+Game volume -	Game volume -	Sonido del juego -
+Game volume: %d%%	Game volume: %d%%	Sonido del juego: %d%%
+Left	Left	Izquierdo
+Load	Load	Cargar estado
+Load slot %02d?	Load slot %02d?	Cargar estado: %02d?
+Load state	Load state	Cargar estado
+Loaded slot %02d	Loaded slot %02d	Cargado: ranura %02d
+Menu	Menu	Menú
+Move, resize, or fade buttons	Move, resize, or fade buttons	Mover los botones
+Next	Next	Siguiente
+Next page	Next page	Siguiente
+Next slot	Next slot	Ranura +
+Off	Off	Desactivado
+On	On	Activado
+Original aspect	Original aspect	Tamaño original
+Overwrite	Overwrite	Sobrescribir
+Overwrite slot %02d?	Overwrite slot %02d?	Sobrescribir: ranura %02d?
+Physical buttons	Physical buttons	Botones
+Picture: %s	Picture: %s	Imagen: %s
+Play/Pause	Play/Pause	Reproducir/Pausa
+Previous	Previous	Anterior
+Previous game restarted after ROM error	Previous game restarted after ROM error	No se pudo abrir el juego
+Previous page	Previous page	Anterior
+Previous slot	Previous slot	Ranura -
+Q2 Now Playing	Q2 Now Playing	Reproduciendo
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Sonido no disponible
+Q2 audio request timed out	Q2 audio request timed out	Sonido no disponible
+Q2 music	Q2 music	Música del Q2
+Q2 music (on)	Q2 music (on)	Música del Q2 (activado)
+Q2 music is selected	Q2 music is selected	Música del Q2
+ROM library	ROM library	Biblioteca
+Refresh	Refresh	Actualizar biblioteca
+Reset controls	Reset controls	Restablecer controles
+Resume	Resume	Reanudar
+Return	Return	Atrás
+Right	Right	Derecho
+Save	Save	Guardar
+Save state	Save state	Guardar estado
+Save states	Save states	Estados guardados
+Saved	Saved	Guardado
+Saved to slot %02d	Saved to slot %02d	Guardado: ranura %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	Usa la rueda y Centro, o toca
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Usa la rueda y Centro, o toca
+Select	Select	Elegir
+Size +	Size +	Tamaño +
+Size -	Size -	Tamaño -
+Slot %02d of %d	Slot %02d of %d	Ranura %02d / %d
+Speed: %dx	Speed: %dx	Velocidad: %dx
+Stretch to fill	Stretch to fill	Estirar
+Switching output...	Switching output...	Cambiando...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Se reemplazará el estado guardado
+This slot is empty	This slot is empty	Ranura vacía
+Touch button	Touch button	Botones táctiles
+Touch buttons	Touch buttons	Botones táctiles
+Unassigned	Unassigned	Sin asignar
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Se perderá lo no guardado
+Up	Up	Arriba

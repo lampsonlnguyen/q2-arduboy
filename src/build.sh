@@ -11,7 +11,7 @@ src=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 mkdir -p "$(dirname "$out")"
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
-for unit in main platform crt-q2; do
+for unit in main q2_lang platform crt-q2; do
     extra=
     if [ "$unit" = main ]; then extra=-Dmain=q2_app_main; fi
     "$CC_Q2" --target=mipsel-linux-gnu --sysroot="$SYSROOT" \
@@ -29,7 +29,7 @@ if [ -f "$SYSROOT/lib/libatomic.so.1" ]; then set -- "$@" "$SYSROOT/lib/libatomi
     -e __start --dynamic-linker /lib/ld-linux-mipsn8.so.1 \
     --image-base=0x400000 -z noexecstack --hash-style=sysv --build-id=none \
     --gc-sections --eh-frame-hdr --error-limit=0 --export-dynamic-symbol=_IO_stdin_used -s \
-    -o "$out" "$tmp/crt-q2.o" "$tmp/main.o" "$tmp/platform.o" \
+    -o "$out" "$tmp/crt-q2.o" "$tmp/main.o" "$tmp/q2_lang.o" "$tmp/platform.o" \
     --start-group "$ARDENS_ARCHIVE" "$@" \
     "$SYSROOT/lib/libc.so.6" "$SYSROOT/lib/libm.so.6" "$SYSROOT/lib/libdl.so.2" \
     "$SYSROOT/lib/libpthread.so.0" "$SYSROOT/lib/libasound.so.2" \

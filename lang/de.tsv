@@ -1,0 +1,95 @@
+# Deutsch
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  Deckkraft %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	Etwas ging schief. Erneut versuchen
+Assign action	Assign action	Aktion zuweisen
+Audio	Audio	Ton
+Back	Back	Zurück
+Back to emulator menu	Back to emulator menu	Zurück
+Cancel	Cancel	Abbrechen
+Centre	Centre	Mitte
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Wähle die Funktion der Taste
+Choose a game	Choose a game	Spiel wählen
+Choose next overlay	Choose next overlay	Nächste Taste
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Wähle die Tasten im Spiel
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	Spiele kopieren nach: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	Nicht geladen: Platz %02d
+Could not open this ROM	Could not open this ROM	Spiel lässt sich nicht öffnen
+Could not preserve the current game	Could not preserve the current game	Nicht gespeichert
+Could not save overlay settings	Could not save overlay settings	Nicht gespeichert
+Could not save slot %02d	Could not save slot %02d	Nicht gespeichert: Platz %02d
+Crop to fill	Crop to fill	Zuschneiden
+Default controls restored	Default controls restored	Steuerung zurückgesetzt
+Display and controls	Display and controls	Anzeige und Steuerung
+Done	Done	Fertig
+Down	Down	Runter
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Taste ziehen oder Option wählen
+Empty slot	Empty slot	Leerer Platz
+Emulator Menu	Emulator Menu	Menü
+Exit	Exit	Beenden
+Exit to Q2-Pod	Exit to Q2-Pod	Zurück zu Q2 Pod
+Fade +	Fade +	Deckkr. +
+Fade -	Fade -	Deckkr. -
+Fast-forward: Off	Fast-forward: Off	Vorspulen: Aus
+Fast-forward: On	Fast-forward: On	Vorspulen: Ein
+Game audio	Game audio	Spielton
+Game audio (on)	Game audio (on)	Spielton (Ein)
+Game audio is selected	Game audio is selected	Spielton
+Game volume +	Game volume +	Spielton +
+Game volume -	Game volume -	Spielton -
+Game volume: %d%%	Game volume: %d%%	Spielton: %d%%
+Left	Left	Links
+Load	Load	Stand laden
+Load slot %02d?	Load slot %02d?	Stand laden: %02d?
+Load state	Load state	Stand laden
+Loaded slot %02d	Loaded slot %02d	Geladen: Platz %02d
+Menu	Menu	Menü
+Move, resize, or fade buttons	Move, resize, or fade buttons	Tasten verschieben
+Next	Next	Weiter
+Next page	Next page	Weiter
+Next slot	Next slot	Platz +
+Off	Off	Aus
+On	On	Ein
+Original aspect	Original aspect	Originalgröße
+Overwrite	Overwrite	Überschreiben
+Overwrite slot %02d?	Overwrite slot %02d?	Überschreiben: Platz %02d?
+Physical buttons	Physical buttons	Tasten
+Picture: %s	Picture: %s	Bild: %s
+Play/Pause	Play/Pause	Wiedergabe/Pause
+Previous	Previous	Vorherige
+Previous game restarted after ROM error	Previous game restarted after ROM error	Spiel lässt sich nicht öffnen
+Previous page	Previous page	Vorherige
+Previous slot	Previous slot	Platz -
+Q2 Now Playing	Q2 Now Playing	Aktuelle Wiedergabe
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Ton nicht verfügbar
+Q2 audio request timed out	Q2 audio request timed out	Ton nicht verfügbar
+Q2 music	Q2 music	Q2-Musik
+Q2 music (on)	Q2 music (on)	Q2-Musik (Ein)
+Q2 music is selected	Q2 music is selected	Q2-Musik
+ROM library	ROM library	Bibliothek
+Refresh	Refresh	Bibliothek aktualisieren
+Reset controls	Reset controls	Steuerung zurücksetzen
+Resume	Resume	Fortsetzen
+Return	Return	Zurück
+Right	Right	Rechts
+Save	Save	Speichern
+Save state	Save state	Stand speichern
+Save states	Save states	Spielstände
+Saved	Saved	Gespeichert
+Saved to slot %02d	Saved to slot %02d	Gespeichert: Platz %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	Rad und Mitte nutzen oder tippen
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Rad und Mitte nutzen oder tippen
+Select	Select	Wählen
+Size +	Size +	Größe +
+Size -	Size -	Größe -
+Slot %02d of %d	Slot %02d of %d	Platz %02d / %d
+Speed: %dx	Speed: %dx	Tempo: %dx
+Stretch to fill	Stretch to fill	Strecken
+Switching output...	Switching output...	Wird gewechselt...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Der Spielstand wird ersetzt
+This slot is empty	This slot is empty	Leerer Platz
+Touch button	Touch button	Touch-Tasten
+Touch buttons	Touch buttons	Touch-Tasten
+Unassigned	Unassigned	Nicht belegt
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Nicht gespeichertes geht verloren
+Up	Up	Hoch

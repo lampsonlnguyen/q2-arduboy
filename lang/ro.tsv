@@ -1,0 +1,95 @@
+# Română
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  opacitate %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	Ceva n-a mers. Încearcă din nou
+Assign action	Assign action	Atribuie acţiune
+Audio	Audio	Sunet
+Back	Back	Înapoi
+Back to emulator menu	Back to emulator menu	Înapoi
+Cancel	Cancel	Anulează
+Centre	Centre	Centru
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Alege ce face butonul
+Choose a game	Choose a game	Alege un joc
+Choose next overlay	Choose next overlay	Butonul următor
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Alege butoanele afişate în joc
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	Copiază jocurile în: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	Nu s-a putut încărca: loc %02d
+Could not open this ROM	Could not open this ROM	Jocul nu s-a putut deschide
+Could not preserve the current game	Could not preserve the current game	Nu s-a putut salva
+Could not save overlay settings	Could not save overlay settings	Nu s-a putut salva
+Could not save slot %02d	Could not save slot %02d	Nu s-a putut salva: loc %02d
+Crop to fill	Crop to fill	Decupează
+Default controls restored	Default controls restored	Comenzi resetate
+Display and controls	Display and controls	Ecran şi comenzi
+Done	Done	Gata
+Down	Down	Jos
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Trage un buton sau alege
+Empty slot	Empty slot	Loc gol
+Emulator Menu	Emulator Menu	Meniu
+Exit	Exit	Ieşire
+Exit to Q2-Pod	Exit to Q2-Pod	Ieşi în Q2 Pod
+Fade +	Fade +	Opac. +
+Fade -	Fade -	Opac. -
+Fast-forward: Off	Fast-forward: Off	Derulare rapidă: Oprit
+Fast-forward: On	Fast-forward: On	Derulare rapidă: Pornit
+Game audio	Game audio	Sunetul jocului
+Game audio (on)	Game audio (on)	Sunetul jocului (pornit)
+Game audio is selected	Game audio is selected	Sunetul jocului
+Game volume +	Game volume +	Sunetul jocului +
+Game volume -	Game volume -	Sunetul jocului -
+Game volume: %d%%	Game volume: %d%%	Sunetul jocului: %d%%
+Left	Left	Stânga
+Load	Load	Încarcă starea
+Load slot %02d?	Load slot %02d?	Încarcă starea: %02d?
+Load state	Load state	Încarcă starea
+Loaded slot %02d	Loaded slot %02d	Încărcat: loc %02d
+Menu	Menu	Meniu
+Move, resize, or fade buttons	Move, resize, or fade buttons	Mută butoanele
+Next	Next	Următorul
+Next page	Next page	Următorul
+Next slot	Next slot	Loc +
+Off	Off	Oprit
+On	On	Pornit
+Original aspect	Original aspect	Dimensiune originală
+Overwrite	Overwrite	Suprascrie
+Overwrite slot %02d?	Overwrite slot %02d?	Suprascrie: loc %02d?
+Physical buttons	Physical buttons	Butoane
+Picture: %s	Picture: %s	Imagine: %s
+Play/Pause	Play/Pause	Redare/Pauză
+Previous	Previous	Anterior
+Previous game restarted after ROM error	Previous game restarted after ROM error	Jocul nu s-a putut deschide
+Previous page	Previous page	Anterior
+Previous slot	Previous slot	Loc -
+Q2 Now Playing	Q2 Now Playing	Se redă acum
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Sunet indisponibil
+Q2 audio request timed out	Q2 audio request timed out	Sunet indisponibil
+Q2 music	Q2 music	Muzica Q2
+Q2 music (on)	Q2 music (on)	Muzica Q2 (pornit)
+Q2 music is selected	Q2 music is selected	Muzica Q2
+ROM library	ROM library	Bibliotecă
+Refresh	Refresh	Actualizează biblioteca
+Reset controls	Reset controls	Resetează comenzile
+Resume	Resume	Reia
+Return	Return	Înapoi
+Right	Right	Dreapta
+Save	Save	Salvează
+Save state	Save state	Salvează starea
+Save states	Save states	Stări salvate
+Saved	Saved	Salvat
+Saved to slot %02d	Saved to slot %02d	Salvat: loc %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	Foloseşte rotiţa şi Centru sau atinge
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Foloseşte rotiţa şi Centru sau atinge
+Select	Select	Alege
+Size +	Size +	Mărime +
+Size -	Size -	Mărime -
+Slot %02d of %d	Slot %02d of %d	Loc %02d / %d
+Speed: %dx	Speed: %dx	Viteză: %dx
+Stretch to fill	Stretch to fill	Întinde
+Switching output...	Switching output...	Se comută...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Starea salvată va fi înlocuită
+This slot is empty	This slot is empty	Loc gol
+Touch button	Touch button	Butoane tactile
+Touch buttons	Touch buttons	Butoane tactile
+Unassigned	Unassigned	Neatribuit
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Progresul nesalvat se pierde
+Up	Up	Sus

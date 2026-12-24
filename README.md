@@ -61,3 +61,8 @@ Sources: [Ardens](https://github.com/tiberiusbrown/Ardens), [Arduous](https://gi
 
 ### Launch diagnostics (alpha2)
 EmuHub launches use forwarded input only; ALSA is deferred until a game loads and is skipped if EmuHub did not grant an audio device. The first successful framebuffer pan signals readiness to a compatible EmuHub launcher. The startup trace is in `.emuhub/q2-arduboy/q2-arduboy.log`. The old alpha1 device smoke test did not exercise real framebuffer/audio startup.
+
+## Languages
+
+The menus show the language Q2 Pod is set to, in 33 languages. The translations are part of the app; see
+[lang/README.md](lang/README.md) to correct one.

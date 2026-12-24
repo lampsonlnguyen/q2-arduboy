@@ -1,0 +1,95 @@
+# Svenska
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  opacitet %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	Något gick fel. Försök igen
+Assign action	Assign action	Tilldela åtgärd
+Audio	Audio	Ljud
+Back	Back	Tillbaka
+Back to emulator menu	Back to emulator menu	Tillbaka
+Cancel	Cancel	Avbryt
+Centre	Centre	Mitten
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Välj vad knappen gör
+Choose a game	Choose a game	Välj ett spel
+Choose next overlay	Choose next overlay	Nästa knapp
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Välj knappar som visas i spel
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	Kopiera spel till: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	Kunde inte ladda: plats %02d
+Could not open this ROM	Could not open this ROM	Kunde inte öppna spelet
+Could not preserve the current game	Could not preserve the current game	Kunde inte spara
+Could not save overlay settings	Could not save overlay settings	Kunde inte spara
+Could not save slot %02d	Could not save slot %02d	Kunde inte spara: plats %02d
+Crop to fill	Crop to fill	Beskär
+Default controls restored	Default controls restored	Kontroller återställda
+Display and controls	Display and controls	Skärm och kontroller
+Done	Done	Klar
+Down	Down	Ned
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Dra en knapp eller välj
+Empty slot	Empty slot	Tom plats
+Emulator Menu	Emulator Menu	Meny
+Exit	Exit	Avsluta
+Exit to Q2-Pod	Exit to Q2-Pod	Avsluta till Q2 Pod
+Fade +	Fade +	Opacitet +
+Fade -	Fade -	Opacitet -
+Fast-forward: Off	Fast-forward: Off	Snabbspola: Av
+Fast-forward: On	Fast-forward: On	Snabbspola: På
+Game audio	Game audio	Spelljud
+Game audio (on)	Game audio (on)	Spelljud (på)
+Game audio is selected	Game audio is selected	Spelljud
+Game volume +	Game volume +	Spelljud +
+Game volume -	Game volume -	Spelljud -
+Game volume: %d%%	Game volume: %d%%	Spelljud: %d%%
+Left	Left	Vänster
+Load	Load	Ladda läge
+Load slot %02d?	Load slot %02d?	Ladda läge: %02d?
+Load state	Load state	Ladda läge
+Loaded slot %02d	Loaded slot %02d	Laddat: plats %02d
+Menu	Menu	Meny
+Move, resize, or fade buttons	Move, resize, or fade buttons	Flytta knappar
+Next	Next	Nästa
+Next page	Next page	Nästa
+Next slot	Next slot	Plats +
+Off	Off	Av
+On	On	På
+Original aspect	Original aspect	Originalstorlek
+Overwrite	Overwrite	Skriv över
+Overwrite slot %02d?	Overwrite slot %02d?	Skriv över: plats %02d?
+Physical buttons	Physical buttons	Knappar
+Picture: %s	Picture: %s	Bild: %s
+Play/Pause	Play/Pause	Spela/Paus
+Previous	Previous	Föregående
+Previous game restarted after ROM error	Previous game restarted after ROM error	Kunde inte öppna spelet
+Previous page	Previous page	Föregående
+Previous slot	Previous slot	Plats -
+Q2 Now Playing	Q2 Now Playing	Nu spelas
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Ljud är inte tillgängligt
+Q2 audio request timed out	Q2 audio request timed out	Ljud är inte tillgängligt
+Q2 music	Q2 music	Q2-musik
+Q2 music (on)	Q2 music (on)	Q2-musik (på)
+Q2 music is selected	Q2 music is selected	Q2-musik
+ROM library	ROM library	Bibliotek
+Refresh	Refresh	Uppdatera bibliotek
+Reset controls	Reset controls	Återställ kontroller
+Resume	Resume	Återuppta
+Return	Return	Tillbaka
+Right	Right	Höger
+Save	Save	Spara
+Save state	Save state	Spara läge
+Save states	Save states	Sparade lägen
+Saved	Saved	Sparat
+Saved to slot %02d	Saved to slot %02d	Sparat: plats %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	Använd hjulet och Mitten, eller tryck
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Använd hjulet och Mitten, eller tryck
+Select	Select	Välj
+Size +	Size +	Storlek +
+Size -	Size -	Storlek -
+Slot %02d of %d	Slot %02d of %d	Plats %02d / %d
+Speed: %dx	Speed: %dx	Hastighet: %dx
+Stretch to fill	Stretch to fill	Sträck ut
+Switching output...	Switching output...	Växlar...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Det sparade läget ersätts
+This slot is empty	This slot is empty	Tom plats
+Touch button	Touch button	Pekknappar
+Touch buttons	Touch buttons	Pekknappar
+Unassigned	Unassigned	Ej tilldelad
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Osparade framsteg går förlorade
+Up	Up	Upp

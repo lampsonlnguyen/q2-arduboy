@@ -1,0 +1,95 @@
+# Português (Portugal)
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  opacidade %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	Algo correu mal. Tente de novo
+Assign action	Assign action	Atribuir ação
+Audio	Audio	Som
+Back	Back	Voltar
+Back to emulator menu	Back to emulator menu	Voltar
+Cancel	Cancel	Cancelar
+Centre	Centre	Centro
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Escolha o que o botão faz
+Choose a game	Choose a game	Escolha um jogo
+Choose next overlay	Choose next overlay	Botão seguinte
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Escolha os botões visíveis no jogo
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	Copie os jogos para: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	Não foi possível carregar: espaço %02d
+Could not open this ROM	Could not open this ROM	Não foi possível abrir o jogo
+Could not preserve the current game	Could not preserve the current game	Não foi possível guardar
+Could not save overlay settings	Could not save overlay settings	Não foi possível guardar
+Could not save slot %02d	Could not save slot %02d	Não foi possível guardar: espaço %02d
+Crop to fill	Crop to fill	Cortar
+Default controls restored	Default controls restored	Controlos repostos
+Display and controls	Display and controls	Ecrã e controlos
+Done	Done	Concluído
+Down	Down	Baixo
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Arraste um botão ou escolha
+Empty slot	Empty slot	Espaço vazio
+Emulator Menu	Emulator Menu	Menu
+Exit	Exit	Sair
+Exit to Q2-Pod	Exit to Q2-Pod	Sair para o Q2 Pod
+Fade +	Fade +	Opac. +
+Fade -	Fade -	Opac. -
+Fast-forward: Off	Fast-forward: Off	Avanço rápido: Desativado
+Fast-forward: On	Fast-forward: On	Avanço rápido: Ativado
+Game audio	Game audio	Som do jogo
+Game audio (on)	Game audio (on)	Som do jogo (ativado)
+Game audio is selected	Game audio is selected	Som do jogo
+Game volume +	Game volume +	Som do jogo +
+Game volume -	Game volume -	Som do jogo -
+Game volume: %d%%	Game volume: %d%%	Som do jogo: %d%%
+Left	Left	Esquerdo
+Load	Load	Carregar estado
+Load slot %02d?	Load slot %02d?	Carregar estado: %02d?
+Load state	Load state	Carregar estado
+Loaded slot %02d	Loaded slot %02d	Carregado: espaço %02d
+Menu	Menu	Menu
+Move, resize, or fade buttons	Move, resize, or fade buttons	Mover botões
+Next	Next	Seguinte
+Next page	Next page	Seguinte
+Next slot	Next slot	Espaço +
+Off	Off	Desativado
+On	On	Ativado
+Original aspect	Original aspect	Tamanho original
+Overwrite	Overwrite	Substituir
+Overwrite slot %02d?	Overwrite slot %02d?	Substituir: espaço %02d?
+Physical buttons	Physical buttons	Botões
+Picture: %s	Picture: %s	Imagem: %s
+Play/Pause	Play/Pause	Reproduzir/Pausa
+Previous	Previous	Anterior
+Previous game restarted after ROM error	Previous game restarted after ROM error	Não foi possível abrir o jogo
+Previous page	Previous page	Anterior
+Previous slot	Previous slot	Espaço -
+Q2 Now Playing	Q2 Now Playing	A reproduzir
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Som indisponível
+Q2 audio request timed out	Q2 audio request timed out	Som indisponível
+Q2 music	Q2 music	Música do Q2
+Q2 music (on)	Q2 music (on)	Música do Q2 (ativado)
+Q2 music is selected	Q2 music is selected	Música do Q2
+ROM library	ROM library	Biblioteca
+Refresh	Refresh	Atualizar biblioteca
+Reset controls	Reset controls	Repor controlos
+Resume	Resume	Retomar
+Return	Return	Voltar
+Right	Right	Direito
+Save	Save	Guardar
+Save state	Save state	Guardar estado
+Save states	Save states	Estados guardados
+Saved	Saved	Guardado
+Saved to slot %02d	Saved to slot %02d	Guardado: espaço %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	Use a roda e Centro, ou toque
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Use a roda e Centro, ou toque
+Select	Select	Escolher
+Size +	Size +	Tam. +
+Size -	Size -	Tam. -
+Slot %02d of %d	Slot %02d of %d	Espaço %02d / %d
+Speed: %dx	Speed: %dx	Velocidade: %dx
+Stretch to fill	Stretch to fill	Esticar
+Switching output...	Switching output...	A mudar...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	O estado guardado será substituído
+This slot is empty	This slot is empty	Espaço vazio
+Touch button	Touch button	Botões táteis
+Touch buttons	Touch buttons	Botões táteis
+Unassigned	Unassigned	Sem função
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	O progresso não guardado será perdido
+Up	Up	Cima

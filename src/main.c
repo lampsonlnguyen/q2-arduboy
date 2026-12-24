@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
 #include "platform.h"
+#include "q2_lang.h"
 #include "libretro.h"
 #include <dlfcn.h>
 #include "font.h"
@@ -123,7 +124,7 @@ static int drag_x, drag_y, edit_start_x, edit_start_y, edit_moved, touch_button 
 static enum Action confirm_action;
 static uint64_t wheel_time, notice_end, next_save;
 static unsigned physical_keys, touch_keys, pressed_this_frame;
-static char notice[95];
+static char notice[256];
 static const char *data_dir = "/mnt/mmc/q2-arduboy";
 static char rom_dir[PATH_CAP], save_dir[PATH_CAP], game_base[PATH_CAP], config_file[PATH_CAP];
 static char active_rom[PATH_CAP];
@@ -227,7 +228,7 @@ static bool inside_shape(int x, int y, int w, int h, int radius) {
     return dx * dx + dy * dy < radius * radius;
 }
 static void status(const char *message) {
-    snprintf(notice, sizeof notice, "%s", message);
+    snprintf(notice, sizeof notice, "%s", q2l_text(message));
     notice_end = clock_ns() + 3000000000ull;
     dirty = 1;
 }
@@ -237,7 +238,29 @@ static void rect(int x, int y, int w, int h, uint32_t fill) {
     for (int row = top; row < bottom; ++row)
         for (int col = left; col < right; ++col) canvas[row * WIDTH + col] = fill;
 }
+/* The Q2 Pod language's texts (q2_lang.h): T a text, F a printf format. Names of games and files
+ * are never looked up. */
+#define T q2l_text
+#define F q2l_format
+static uint32_t blend_video(uint32_t a, uint32_t b, unsigned weight) {
+    unsigned rb = ((a & 0xff00ff) * (256 - weight) + (b & 0xff00ff) * weight) >> 8;
+    unsigned g = ((a & 0x00ff00) * (256 - weight) + (b & 0x00ff00) * weight) >> 8;
+    return RGB((rb & 0xff00ff) | (g & 0xff00));
+}
+typedef struct { uint32_t ink; int left, right; } LangInk;
+static void lang_put(void *context, int x, int y, unsigned alpha) {
+    const LangInk *c = context;
+    if (x < c->left || x >= c->right || y < 0 || y >= HEIGHT) return;
+    uint32_t *pixel = &canvas[y * WIDTH + x];
+    *pixel = alpha == 255 ? c->ink : blend_video(*pixel, c->ink, alpha);
+}
+/* text in one of the player's sizes (16, 20, 24) between x and limit, smaller when it's too long */
+static void lang_text(int x, int y, const char *value, uint32_t ink, int limit, int size) {
+    LangInk c = {ink, 0, WIDTH};
+    q2l_draw(value, q2l_fit(value, size, limit - x), size, x, y, limit, lang_put, &c);
+}
 static void text_at(int x, int y, const char *value, uint32_t ink, int limit) {
+    if (q2l_on()) { lang_text(x, y, value, ink, limit, 16); return; }
     for (; *value; ++value) {
         unsigned ch = (unsigned char)*value;
         unsigned a = ch < 32 || ch > 126 ? '?' - 32 : ch - 32;
@@ -271,9 +294,11 @@ static void put_button(int which, const char *label) {
         }
     }
     int label_width = 0;
-    for (const char *p = label; *p; ++p) label_width += advance[*p - 32];
+    label = T(label);
+    if (q2l_on()) label_width = q2l_width(label, q2l_fit(label, 16, b->size - 6));
+    else for (const char *p = label; *p; ++p) label_width += advance[*p - 32];
     text_at(b->x + (b->size - label_width) / 2, b->y + (h - 17) / 2,
-            label, WHITE, b->x + b->size);
+            label, WHITE, b->x + b->size - (q2l_on() ? (b->size - label_width) / 2 : 0));
 }
 static void draw_game(void) {
     int w = WIDTH, h = HEIGHT, base_x = 0, base_y = 0;
@@ -315,8 +340,8 @@ static void draw_game(void) {
 }
 static void header(const char *title, const char *sub) {
     rect(0, 0, WIDTH, HEIGHT, DARK);
-    text_at(17, 10, title, ACCENT, WIDTH - 16);
-    text_at(17, 31, sub, GRAY, WIDTH - 16);
+    text_at(17, 10, T(title), ACCENT, WIDTH - 16);
+    text_at(17, 31, T(sub), GRAY, WIDTH - 16);
 }
 static void row(int index, const char *name, bool selected) {
     int y = 47 + index * 43;
@@ -325,7 +350,7 @@ static void row(int index, const char *name, bool selected) {
 }
 static void box(int x, int y, int w, const char *name, bool enabled) {
     rect(x, y, w, 38, enabled ? RGB(0x245448) : RGB(0x16282b));
-    text_at(x + 8, y + 10, name, enabled ? WHITE : GRAY, x + w - 4);
+    text_at(x + 8, y + 10, T(name), enabled ? WHITE : GRAY, x + w - 4);
 }
 static int file_path(char *path, size_t capacity, const char *base, const char *ext) {
     int n = snprintf(path, capacity, "%s%s", base, ext);
@@ -533,10 +558,10 @@ static void set_screen(enum Screen next) {
 }
 static bool do_state(enum Action a) {
     bool ok = state_io(a, slot);
-    char message[60];
-    snprintf(message, sizeof message, "%s slot %02d",
-             ok ? (a == SAVE ? "Saved to" : "Loaded") : (a == SAVE ? "Could not save" : "Could not load"),
-             slot + 1);
+    char message[192];
+    snprintf(message, sizeof message,
+             ok ? (a == SAVE ? F("Saved to slot %02d") : F("Loaded slot %02d"))
+                : (a == SAVE ? F("Could not save slot %02d") : F("Could not load slot %02d")), slot + 1);
     status(message);
     return ok;
 }
@@ -681,15 +706,15 @@ static void close_rom(void) {
     fast = 0;
     if (!smoke) platform_audio_reset();
 }
-typedef struct { int x, y, w, h; bool enabled; char label[96]; } MenuItem;
+typedef struct { int x, y, w, h; bool enabled; char label[256]; } MenuItem;
 
 static int menu_items(MenuItem *items) {
     int count = 0;
-    char label[96];
+    char label[256];
 #define ITEM(x_, y_, w_, h_, label_, enabled_) do { \
     MenuItem *m = &items[count++]; \
     *m = (MenuItem){x_, y_, w_, h_, enabled_, {0}}; \
-    snprintf(m->label, sizeof m->label, "%s", (label_)); \
+    snprintf(m->label, sizeof m->label, "%s", T(label_)); \
 } while (0)
     switch (screen) {
     case MENU:
@@ -697,7 +722,7 @@ static int menu_items(MenuItem *items) {
         ITEM(190, 50, 170, 41, "Q2 Now Playing", native_supported && !pending_action);
         ITEM(15, 94, 345, 41, "Save states", true);
         ITEM(15, 138, 170, 41, fast ? "Fast-forward: On" : "Fast-forward: Off", true);
-        snprintf(label, sizeof label, "Speed: %dx", fast_rate);
+        snprintf(label, sizeof label, F("Speed: %dx"), fast_rate);
         ITEM(190, 138, 170, 41, label, true);
         ITEM(15, 182, 170, 41, "Display and controls", true);
         ITEM(190, 182, 170, 41, "Audio", true);
@@ -713,7 +738,7 @@ static int menu_items(MenuItem *items) {
         break;
     case SETTINGS: {
         static const char *const modes[] = {"Original aspect", "Crop to fill", "Stretch to fill"};
-        snprintf(label, sizeof label, "Picture: %s", modes[scaling]);
+        snprintf(label, sizeof label, F("Picture: %s"), T(modes[scaling]));
         ITEM(15, 53, 345, 43, label, true);
         ITEM(15, 103, 345, 43, "Physical buttons", true);
         ITEM(15, 153, 345, 43, "Touch buttons", true);
@@ -724,7 +749,7 @@ static int menu_items(MenuItem *items) {
     }
     case PHYSICAL:
         for (int i = 0; i < PHYSICAL_COUNT; ++i) {
-            snprintf(label, sizeof label, "%s: %s", physical_names[i], action_name(physical_map[i]));
+            snprintf(label, sizeof label, F("%s: %s"), T(physical_names[i]), T(action_name(physical_map[i])));
             ITEM(15, 49 + i * 43, 345, 39, label, true);
         }
         ITEM(15, 267, 345, 40, "Back", true);
@@ -739,9 +764,9 @@ static int menu_items(MenuItem *items) {
             if (k >= total) break;
             if (screen == TOUCH) {
                 int id = touch_choices[k];
-                snprintf(label, sizeof label, "%s: %s", button_label(id, &buttons[id]),
-                         buttons[id].visible ? "On" : "Off");
-            } else snprintf(label, sizeof label, "%s", actions[k].name);
+                snprintf(label, sizeof label, F("%s: %s"), T(button_label(id, &buttons[id])),
+                         T(buttons[id].visible ? "On" : "Off"));
+            } else snprintf(label, sizeof label, "%s", T(actions[k].name));
             ITEM(15 + (i % 2) * 175, 58 + (i / 2) * 60, 170, 51, label, true);
         }
         ITEM(15, 252, 110, 49, "Previous page", page > 0);
@@ -775,7 +800,7 @@ static int menu_items(MenuItem *items) {
     return count;
 }
 static void draw_ui(void) {
-    char label[256], sub[128];
+    char label[256], sub[256];
     switch (screen) {
     case GAME: draw_game(); break;
     case BROWSER: {
@@ -794,13 +819,13 @@ static void draw_ui(void) {
         break;
     case STATES: {
         time_t when;
-        snprintf(sub, sizeof sub, "Slot %02d of %d", slot + 1, SLOTS);
+        snprintf(sub, sizeof sub, F("Slot %02d of %d"), slot + 1, SLOTS);
         header("Save states", sub);
         if (state_info(slot, &when)) {
             struct tm *tm = localtime(&when);
             if (!tm || !strftime(label, sizeof label, "%Y-%m-%d  %H:%M:%S", tm))
-                snprintf(label, sizeof label, "Saved");
-        } else snprintf(label, sizeof label, "Empty slot");
+                snprintf(label, sizeof label, "%s", T("Saved"));
+        } else snprintf(label, sizeof label, "%s", T("Empty slot"));
         text_at(17, 64, label, WHITE, WIDTH - 15);
         break;
     }
@@ -819,19 +844,19 @@ static void draw_ui(void) {
     case EDIT:
         draw_game();
         rect(0, 55, WIDTH, 38, DARK);
-        text_at(12, 57, "Drag an overlay or choose an action.", WHITE, WIDTH - 10);
-        snprintf(label, sizeof label, "%s  %d px  %d%% opacity",
-                 button_label(edit_button, &buttons[edit_button]), buttons[edit_button].size, buttons[edit_button].opacity);
+        text_at(12, 57, T("Drag an overlay or choose an action."), WHITE, WIDTH - 10);
+        snprintf(label, sizeof label, F("%s  %d px  %d%% opacity"),
+                 T(button_label(edit_button, &buttons[edit_button])), buttons[edit_button].size, buttons[edit_button].opacity);
         text_at(12, 73, label, ACCENT, WIDTH - 10);
         break;
     case AUDIO:
         header("Audio", pending_action == AUDIO_GAME || pending_action == AUDIO_MUSIC
                        ? "Switching output..." : music_mode ? "Q2 music is selected" : "Game audio is selected");
-        snprintf(label, sizeof label, "Game volume: %d%%", local_volume);
+        snprintf(label, sizeof label, F("Game volume: %d%%"), local_volume);
         text_at(17, 194, label, WHITE, WIDTH - 16);
         break;
     case CONFIRM:
-        snprintf(label, sizeof label, confirm_action == SAVE ? "Overwrite slot %02d?" : "Load slot %02d?",
+        snprintf(label, sizeof label, confirm_action == SAVE ? F("Overwrite slot %02d?") : F("Load slot %02d?"),
                  slot + 1);
         header(label, confirm_action == SAVE ? "This replaces the saved state in that slot."
                                              : "Unsaved progress in this session will be lost.");
@@ -1316,6 +1341,7 @@ int main(int argc, char **argv) {
     }
     load_config();
     locate_app(argv[0]);
+    (void)q2l_init_app();   /* the language Q2 Pod is set to; English without one */
     if (smoke) {
         int result = smoke_test(argv[2]);
         for (int i = 4; !result && i < argc; ++i) result = smoke_test(argv[i]);

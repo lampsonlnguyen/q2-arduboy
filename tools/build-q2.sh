@@ -42,6 +42,10 @@ if readelf -d "$STAGE/q2-arduboy" | grep NEEDED | grep -q ld-linux-mipsn8; then
     patchelf --remove-needed ld-linux-mipsn8.so.1 "$STAGE/q2-arduboy"
 fi
 cp "$ROOT/package/.arduboy/q2app" "$STAGE/"
+# The languages Q2 Pod can be set to (tools/langpack.py).
+python3 "$ROOT/tools/langpack.py" check
+mkdir -p "$STAGE/lang"
+cp "$ROOT"/lang/*.q2l "$STAGE/lang/"
 cp "$ROOT/COPYING" "$STAGE/licenses/Q2-frontend-GPL-2.0.txt"
 cp "$ROOT/src/FONT-LICENSE" "$STAGE/licenses/font.txt"
 cp "$SRC/LICENSE.txt" "$STAGE/licenses/Ardens-MIT.txt"

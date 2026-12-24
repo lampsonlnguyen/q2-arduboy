@@ -1,0 +1,95 @@
+# Tiếng Việt
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  độ mờ %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	Có lỗi xảy ra. Hãy thử lại
+Assign action	Assign action	Gán chức năng
+Audio	Audio	Âm thanh
+Back	Back	Quay lại
+Back to emulator menu	Back to emulator menu	Quay lại
+Cancel	Cancel	Hủy
+Centre	Centre	Nút giữa
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Chọn chức năng của nút
+Choose a game	Choose a game	Chọn game
+Choose next overlay	Choose next overlay	Nút tiếp theo
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Chọn các nút hiện khi chơi
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	Chép game vào: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	Không tải được: ô %02d
+Could not open this ROM	Could not open this ROM	Không mở được game này
+Could not preserve the current game	Could not preserve the current game	Không lưu được
+Could not save overlay settings	Could not save overlay settings	Không lưu được
+Could not save slot %02d	Could not save slot %02d	Không lưu được: ô %02d
+Crop to fill	Crop to fill	Cắt cho đầy
+Default controls restored	Default controls restored	Đã đặt lại điều khiển
+Display and controls	Display and controls	Hiển thị và điều khiển
+Done	Done	Xong
+Down	Down	Xuống
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Kéo một nút hoặc chọn mục
+Empty slot	Empty slot	Ô trống
+Emulator Menu	Emulator Menu	Menu
+Exit	Exit	Thoát
+Exit to Q2-Pod	Exit to Q2-Pod	Thoát về Q2 Pod
+Fade +	Fade +	Độ mờ +
+Fade -	Fade -	Độ mờ -
+Fast-forward: Off	Fast-forward: Off	Tua nhanh: Tắt
+Fast-forward: On	Fast-forward: On	Tua nhanh: Bật
+Game audio	Game audio	Âm thanh game
+Game audio (on)	Game audio (on)	Âm thanh game (bật)
+Game audio is selected	Game audio is selected	Âm thanh game
+Game volume +	Game volume +	Âm thanh game +
+Game volume -	Game volume -	Âm thanh game -
+Game volume: %d%%	Game volume: %d%%	Âm thanh game: %d%%
+Left	Left	Trái
+Load	Load	Tải trạng thái
+Load slot %02d?	Load slot %02d?	Tải trạng thái: %02d?
+Load state	Load state	Tải trạng thái
+Loaded slot %02d	Loaded slot %02d	Đã tải: ô %02d
+Menu	Menu	Menu
+Move, resize, or fade buttons	Move, resize, or fade buttons	Di chuyển, đổi cỡ nút
+Next	Next	Tiếp
+Next page	Next page	Tiếp
+Next slot	Next slot	Ô +
+Off	Off	Tắt
+On	On	Bật
+Original aspect	Original aspect	Tỷ lệ gốc
+Overwrite	Overwrite	Ghi đè
+Overwrite slot %02d?	Overwrite slot %02d?	Ghi đè: ô %02d?
+Physical buttons	Physical buttons	Nút bấm
+Picture: %s	Picture: %s	Hình ảnh: %s
+Play/Pause	Play/Pause	Phát/Tạm dừng
+Previous	Previous	Trước
+Previous game restarted after ROM error	Previous game restarted after ROM error	Không mở được game này
+Previous page	Previous page	Trước
+Previous slot	Previous slot	Ô -
+Q2 Now Playing	Q2 Now Playing	Đang phát
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Không dùng được âm thanh
+Q2 audio request timed out	Q2 audio request timed out	Không dùng được âm thanh
+Q2 music	Q2 music	Nhạc Q2
+Q2 music (on)	Q2 music (on)	Nhạc Q2 (bật)
+Q2 music is selected	Q2 music is selected	Nhạc Q2
+ROM library	ROM library	Thư viện
+Refresh	Refresh	Làm mới thư viện
+Reset controls	Reset controls	Đặt lại điều khiển
+Resume	Resume	Tiếp tục
+Return	Return	Nút Quay lại
+Right	Right	Phải
+Save	Save	Lưu
+Save state	Save state	Lưu trạng thái
+Save states	Save states	Bản lưu trạng thái
+Saved	Saved	Đã lưu
+Saved to slot %02d	Saved to slot %02d	Đã lưu: ô %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	Dùng vòng xoay và Nút giữa, hoặc chạm
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Dùng vòng xoay và Nút giữa, hoặc chạm
+Select	Select	Chọn
+Size +	Size +	Cỡ +
+Size -	Size -	Cỡ -
+Slot %02d of %d	Slot %02d of %d	Ô %02d / %d
+Speed: %dx	Speed: %dx	Tốc độ: %dx
+Stretch to fill	Stretch to fill	Kéo cho đầy
+Switching output...	Switching output...	Đang chuyển...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Bản lưu cũ sẽ bị thay thế
+This slot is empty	This slot is empty	Ô trống
+Touch button	Touch button	Nút cảm ứng
+Touch buttons	Touch buttons	Nút cảm ứng
+Unassigned	Unassigned	Chưa gán
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Tiến trình chưa lưu sẽ mất
+Up	Up	Lên

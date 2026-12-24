@@ -1,0 +1,95 @@
+# Bosanski
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  neprozirnost %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	Nešto nije u redu. Pokušaj opet
+Assign action	Assign action	Dodijeli radnju
+Audio	Audio	Zvuk
+Back	Back	Nazad
+Back to emulator menu	Back to emulator menu	Nazad
+Cancel	Cancel	Otkaži
+Centre	Centre	Sredina
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Odaberi šta dugme radi
+Choose a game	Choose a game	Odaberi igru
+Choose next overlay	Choose next overlay	Sljedeće dugme
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Odaberi dugmad u igri
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	Kopiraj igre u: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	Nije učitano: slot %02d
+Could not open this ROM	Could not open this ROM	Igra se ne može otvoriti
+Could not preserve the current game	Could not preserve the current game	Nije snimljeno
+Could not save overlay settings	Could not save overlay settings	Nije snimljeno
+Could not save slot %02d	Could not save slot %02d	Nije snimljeno: slot %02d
+Crop to fill	Crop to fill	Izreži da ispuni
+Default controls restored	Default controls restored	Kontrole vraćene
+Display and controls	Display and controls	Prikaz i kontrole
+Done	Done	Gotovo
+Down	Down	Dolje
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Prevuci dugme ili odaberi opciju
+Empty slot	Empty slot	Prazan slot
+Emulator Menu	Emulator Menu	Meni
+Exit	Exit	Izađi
+Exit to Q2-Pod	Exit to Q2-Pod	Izađi u Q2 Pod
+Fade +	Fade +	Prozirn. +
+Fade -	Fade -	Prozirn. -
+Fast-forward: Off	Fast-forward: Off	Ubrzavanje: Isklj.
+Fast-forward: On	Fast-forward: On	Ubrzavanje: Uklj.
+Game audio	Game audio	Zvuk igre
+Game audio (on)	Game audio (on)	Zvuk igre (uklj.)
+Game audio is selected	Game audio is selected	Zvuk igre
+Game volume +	Game volume +	Zvuk igre +
+Game volume -	Game volume -	Zvuk igre -
+Game volume: %d%%	Game volume: %d%%	Zvuk igre: %d%%
+Left	Left	Lijevo
+Load	Load	Učitaj stanje
+Load slot %02d?	Load slot %02d?	Učitaj stanje: %02d?
+Load state	Load state	Učitaj stanje
+Loaded slot %02d	Loaded slot %02d	Učitano: slot %02d
+Menu	Menu	Meni
+Move, resize, or fade buttons	Move, resize, or fade buttons	Pomjeri dugmad
+Next	Next	Dalje
+Next page	Next page	Dalje
+Next slot	Next slot	Slot +
+Off	Off	Isklj.
+On	On	Uklj.
+Original aspect	Original aspect	Izvorna veličina
+Overwrite	Overwrite	Prepiši
+Overwrite slot %02d?	Overwrite slot %02d?	Prepiši: slot %02d?
+Physical buttons	Physical buttons	Dugmad
+Picture: %s	Picture: %s	Slika: %s
+Play/Pause	Play/Pause	Play/Pauza
+Previous	Previous	Prethodno
+Previous game restarted after ROM error	Previous game restarted after ROM error	Igra se ne može otvoriti
+Previous page	Previous page	Prethodno
+Previous slot	Previous slot	Slot -
+Q2 Now Playing	Q2 Now Playing	Trenutno svira
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Zvuk nije dostupan
+Q2 audio request timed out	Q2 audio request timed out	Zvuk nije dostupan
+Q2 music	Q2 music	Muzika Q2
+Q2 music (on)	Q2 music (on)	Muzika Q2 (uklj.)
+Q2 music is selected	Q2 music is selected	Muzika Q2
+ROM library	ROM library	Biblioteka
+Refresh	Refresh	Osvježi biblioteku
+Reset controls	Reset controls	Vrati kontrole
+Resume	Resume	Nastavi
+Return	Return	Nazad
+Right	Right	Desno
+Save	Save	Spremi
+Save state	Save state	Snimi stanje
+Save states	Save states	Snimljena stanja
+Saved	Saved	Snimljeno
+Saved to slot %02d	Saved to slot %02d	Snimljeno: slot %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	Koristi točkić i Sredinu ili dodirni
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Koristi točkić i Sredinu ili dodirni
+Select	Select	Odaberi
+Size +	Size +	Veličina +
+Size -	Size -	Veličina -
+Slot %02d of %d	Slot %02d of %d	Slot %02d / %d
+Speed: %dx	Speed: %dx	Brzina: %dx
+Stretch to fill	Stretch to fill	Razvuci da ispuni
+Switching output...	Switching output...	Prebacivanje...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Snimljeno stanje će biti zamijenjeno
+This slot is empty	This slot is empty	Prazan slot
+Touch button	Touch button	Dugmad na dodir
+Touch buttons	Touch buttons	Dugmad na dodir
+Unassigned	Unassigned	Nedodijeljeno
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Nesnimljeni napredak će se izgubiti
+Up	Up	Gore

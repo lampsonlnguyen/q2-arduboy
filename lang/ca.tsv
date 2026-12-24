@@ -1,0 +1,95 @@
+# Català
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  opacitat %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	Alguna cosa ha fallat. Torna-hi
+Assign action	Assign action	Assigna una acció
+Audio	Audio	So
+Back	Back	Enrere
+Back to emulator menu	Back to emulator menu	Enrere
+Cancel	Cancel	Cancel·la
+Centre	Centre	Centre
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Tria què fa el botó
+Choose a game	Choose a game	Tria un joc
+Choose next overlay	Choose next overlay	Botó següent
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Tria els botons que es veuen als jocs
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	Copia els jocs a: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	No s'ha pogut carregar: espai %02d
+Could not open this ROM	Could not open this ROM	No s'ha pogut obrir el joc
+Could not preserve the current game	Could not preserve the current game	No s'ha pogut desar
+Could not save overlay settings	Could not save overlay settings	No s'ha pogut desar
+Could not save slot %02d	Could not save slot %02d	No s'ha pogut desar: espai %02d
+Crop to fill	Crop to fill	Retalla per omplir
+Default controls restored	Default controls restored	Controls restablerts
+Display and controls	Display and controls	Pantalla i controls
+Done	Done	Fet
+Down	Down	Avall
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Arrossega un botó o tria una opció
+Empty slot	Empty slot	Espai buit
+Emulator Menu	Emulator Menu	Menú
+Exit	Exit	Surt
+Exit to Q2-Pod	Exit to Q2-Pod	Surt a Q2 Pod
+Fade +	Fade +	Opacitat +
+Fade -	Fade -	Opacitat -
+Fast-forward: Off	Fast-forward: Off	Avanç ràpid: Desactivat
+Fast-forward: On	Fast-forward: On	Avanç ràpid: Activat
+Game audio	Game audio	So del joc
+Game audio (on)	Game audio (on)	So del joc (activat)
+Game audio is selected	Game audio is selected	So del joc
+Game volume +	Game volume +	So del joc +
+Game volume -	Game volume -	So del joc -
+Game volume: %d%%	Game volume: %d%%	So del joc: %d%%
+Left	Left	Esquerre
+Load	Load	Carrega l'estat
+Load slot %02d?	Load slot %02d?	Carrega l'estat: %02d?
+Load state	Load state	Carrega l'estat
+Loaded slot %02d	Loaded slot %02d	Carregat: espai %02d
+Menu	Menu	Menú
+Move, resize, or fade buttons	Move, resize, or fade buttons	Mou els botons
+Next	Next	Següent
+Next page	Next page	Següent
+Next slot	Next slot	Espai +
+Off	Off	Desactivat
+On	On	Activat
+Original aspect	Original aspect	Mida original
+Overwrite	Overwrite	Sobreescriu
+Overwrite slot %02d?	Overwrite slot %02d?	Sobreescriu: espai %02d?
+Physical buttons	Physical buttons	Botons
+Picture: %s	Picture: %s	Imatge: %s
+Play/Pause	Play/Pause	Reprodueix/Pausa
+Previous	Previous	Anterior
+Previous game restarted after ROM error	Previous game restarted after ROM error	No s'ha pogut obrir el joc
+Previous page	Previous page	Anterior
+Previous slot	Previous slot	Espai -
+Q2 Now Playing	Q2 Now Playing	Ara sona
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	So no disponible
+Q2 audio request timed out	Q2 audio request timed out	So no disponible
+Q2 music	Q2 music	Música del Q2
+Q2 music (on)	Q2 music (on)	Música del Q2 (activat)
+Q2 music is selected	Q2 music is selected	Música del Q2
+ROM library	ROM library	Biblioteca
+Refresh	Refresh	Actualitza la biblioteca
+Reset controls	Reset controls	Restableix els controls
+Resume	Resume	Reprèn
+Return	Return	Enrere
+Right	Right	Dret
+Save	Save	Desa
+Save state	Save state	Desa l'estat
+Save states	Save states	Estats desats
+Saved	Saved	Desat
+Saved to slot %02d	Saved to slot %02d	Desat: espai %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	Fes servir la roda i Centre, o toca
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Fes servir la roda i Centre, o toca
+Select	Select	Tria
+Size +	Size +	Mida +
+Size -	Size -	Mida -
+Slot %02d of %d	Slot %02d of %d	Espai %02d / %d
+Speed: %dx	Speed: %dx	Velocitat: %dx
+Stretch to fill	Stretch to fill	Estira per omplir
+Switching output...	Switching output...	Canviant...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Se substituirà l'estat desat
+This slot is empty	This slot is empty	Espai buit
+Touch button	Touch button	Botons tàctils
+Touch buttons	Touch buttons	Botons tàctils
+Unassigned	Unassigned	Sense assignar
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Es perdrà el progrés no desat
+Up	Up	Amunt

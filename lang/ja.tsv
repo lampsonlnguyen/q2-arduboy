@@ -1,0 +1,95 @@
+# 日本語
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  不透明度 %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	エラーです。もう一度お試しください
+Assign action	Assign action	動作を割り当て
+Audio	Audio	サウンド
+Back	Back	戻る
+Back to emulator menu	Back to emulator menu	戻る
+Cancel	Cancel	キャンセル
+Centre	Centre	センター
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	ボタンの動作を選択
+Choose a game	Choose a game	ゲームを選択
+Choose next overlay	Choose next overlay	次のボタン
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	ゲーム中に表示するボタン
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	ゲームのコピー先: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	読み込めません: スロット %02d
+Could not open this ROM	Could not open this ROM	ゲームを開けません
+Could not preserve the current game	Could not preserve the current game	保存できません
+Could not save overlay settings	Could not save overlay settings	保存できません
+Could not save slot %02d	Could not save slot %02d	保存できません: スロット %02d
+Crop to fill	Crop to fill	切り抜き
+Default controls restored	Default controls restored	操作をリセットしました
+Display and controls	Display and controls	画面と操作
+Done	Done	完了
+Down	Down	下
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	ボタンをドラッグか項目を選択
+Empty slot	Empty slot	空きスロット
+Emulator Menu	Emulator Menu	メニュー
+Exit	Exit	終了
+Exit to Q2-Pod	Exit to Q2-Pod	Q2 Podに戻る
+Fade +	Fade +	濃さ +
+Fade -	Fade -	濃さ -
+Fast-forward: Off	Fast-forward: Off	早送り: オフ
+Fast-forward: On	Fast-forward: On	早送り: オン
+Game audio	Game audio	ゲーム音
+Game audio (on)	Game audio (on)	ゲーム音 (オン)
+Game audio is selected	Game audio is selected	ゲーム音
+Game volume +	Game volume +	ゲーム音 +
+Game volume -	Game volume -	ゲーム音 -
+Game volume: %d%%	Game volume: %d%%	ゲーム音: %d%%
+Left	Left	左
+Load	Load	ステートを読込
+Load slot %02d?	Load slot %02d?	ステートを読込: %02d?
+Load state	Load state	ステートを読込
+Loaded slot %02d	Loaded slot %02d	読み込みました: スロット %02d
+Menu	Menu	メニュー
+Move, resize, or fade buttons	Move, resize, or fade buttons	ボタンの移動とサイズ
+Next	Next	次へ
+Next page	Next page	次へ
+Next slot	Next slot	スロット +
+Off	Off	オフ
+On	On	オン
+Original aspect	Original aspect	元の比率
+Overwrite	Overwrite	上書き
+Overwrite slot %02d?	Overwrite slot %02d?	上書き: スロット %02d?
+Physical buttons	Physical buttons	ボタン
+Picture: %s	Picture: %s	画面: %s
+Play/Pause	Play/Pause	再生/一時停止
+Previous	Previous	前へ
+Previous game restarted after ROM error	Previous game restarted after ROM error	ゲームを開けません
+Previous page	Previous page	前へ
+Previous slot	Previous slot	スロット -
+Q2 Now Playing	Q2 Now Playing	再生中
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	音声を使えません
+Q2 audio request timed out	Q2 audio request timed out	音声を使えません
+Q2 music	Q2 music	Q2の音楽
+Q2 music (on)	Q2 music (on)	Q2の音楽 (オン)
+Q2 music is selected	Q2 music is selected	Q2の音楽
+ROM library	ROM library	ライブラリ
+Refresh	Refresh	ライブラリを更新
+Reset controls	Reset controls	操作設定をリセット
+Resume	Resume	再開
+Return	Return	戻る
+Right	Right	右
+Save	Save	保存
+Save state	Save state	ステートを保存
+Save states	Save states	ステートセーブ
+Saved	Saved	保存しました
+Saved to slot %02d	Saved to slot %02d	保存しました: スロット %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	ホイールとセンター、またはタップ
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	ホイールとセンター、またはタップ
+Select	Select	選ぶ
+Size +	Size +	サイズ +
+Size -	Size -	サイズ -
+Slot %02d of %d	Slot %02d of %d	スロット %02d / %d
+Speed: %dx	Speed: %dx	速度: %dx
+Stretch to fill	Stretch to fill	引き伸ばし
+Switching output...	Switching output...	切り替え中...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	保存済みステートを上書きします
+This slot is empty	This slot is empty	空きスロット
+Touch button	Touch button	タッチボタン
+Touch buttons	Touch buttons	タッチボタン
+Unassigned	Unassigned	未割り当て
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	未保存の進行は失われます
+Up	Up	上

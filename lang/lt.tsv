@@ -1,0 +1,95 @@
+# Lietuvių
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  nepermatomumas %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	Kažkas nepavyko. Bandykite dar kartą
+Assign action	Assign action	Priskirti veiksmą
+Audio	Audio	Garsas
+Back	Back	Atgal
+Back to emulator menu	Back to emulator menu	Atgal
+Cancel	Cancel	Atšaukti
+Centre	Centre	Centras
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Pasirinkite mygtuko veiksmą
+Choose a game	Choose a game	Pasirinkite žaidimą
+Choose next overlay	Choose next overlay	Kitas mygtukas
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Pasirinkite žaidimo mygtukus
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	Kopijuokite žaidimus į: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	Nepavyko įkelti: vieta %02d
+Could not open this ROM	Could not open this ROM	Nepavyko atverti žaidimo
+Could not preserve the current game	Could not preserve the current game	Nepavyko išsaugoti
+Could not save overlay settings	Could not save overlay settings	Nepavyko išsaugoti
+Could not save slot %02d	Could not save slot %02d	Nepavyko išsaugoti: vieta %02d
+Crop to fill	Crop to fill	Apkarpyti
+Default controls restored	Default controls restored	Valdymas atstatytas
+Display and controls	Display and controls	Ekranas ir valdymas
+Done	Done	Baigta
+Down	Down	Žemyn
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Vilkite mygtuką arba pasirinkite
+Empty slot	Empty slot	Tuščia vieta
+Emulator Menu	Emulator Menu	Meniu
+Exit	Exit	Išeiti
+Exit to Q2-Pod	Exit to Q2-Pod	Išeiti į Q2 Pod
+Fade +	Fade +	Ryškum. +
+Fade -	Fade -	Ryškum. -
+Fast-forward: Off	Fast-forward: Off	Pagreitinti: Išjungta
+Fast-forward: On	Fast-forward: On	Pagreitinti: Įjungta
+Game audio	Game audio	Žaidimo garsas
+Game audio (on)	Game audio (on)	Žaidimo garsas (įjungta)
+Game audio is selected	Game audio is selected	Žaidimo garsas
+Game volume +	Game volume +	Žaidimo garsas +
+Game volume -	Game volume -	Žaidimo garsas -
+Game volume: %d%%	Game volume: %d%%	Žaidimo garsas: %d%%
+Left	Left	Kairysis
+Load	Load	Įkelti būseną
+Load slot %02d?	Load slot %02d?	Įkelti būseną: %02d?
+Load state	Load state	Įkelti būseną
+Loaded slot %02d	Loaded slot %02d	Įkelta: vieta %02d
+Menu	Menu	Meniu
+Move, resize, or fade buttons	Move, resize, or fade buttons	Perkelti mygtukus
+Next	Next	Kitas
+Next page	Next page	Kitas
+Next slot	Next slot	Vieta +
+Off	Off	Išjungta
+On	On	Įjungta
+Original aspect	Original aspect	Originalus dydis
+Overwrite	Overwrite	Perrašyti
+Overwrite slot %02d?	Overwrite slot %02d?	Perrašyti: vieta %02d?
+Physical buttons	Physical buttons	Mygtukai
+Picture: %s	Picture: %s	Vaizdas: %s
+Play/Pause	Play/Pause	Groti/Pauzė
+Previous	Previous	Ankstesnis
+Previous game restarted after ROM error	Previous game restarted after ROM error	Nepavyko atverti žaidimo
+Previous page	Previous page	Ankstesnis
+Previous slot	Previous slot	Vieta -
+Q2 Now Playing	Q2 Now Playing	Groja dabar
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Garsas neprieinamas
+Q2 audio request timed out	Q2 audio request timed out	Garsas neprieinamas
+Q2 music	Q2 music	Q2 muzika
+Q2 music (on)	Q2 music (on)	Q2 muzika (įjungta)
+Q2 music is selected	Q2 music is selected	Q2 muzika
+ROM library	ROM library	Biblioteka
+Refresh	Refresh	Atnaujinti biblioteką
+Reset controls	Reset controls	Atstatyti valdymą
+Resume	Resume	Tęsti
+Return	Return	Atgal
+Right	Right	Dešinysis
+Save	Save	Išsaugoti
+Save state	Save state	Išsaugoti būseną
+Save states	Save states	Išsaugotos būsenos
+Saved	Saved	Išsaugota
+Saved to slot %02d	Saved to slot %02d	Išsaugota: vieta %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	Naudokite ratuką ir Centrą arba lieskite
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Naudokite ratuką ir Centrą arba lieskite
+Select	Select	Rinktis
+Size +	Size +	Dydis +
+Size -	Size -	Dydis -
+Slot %02d of %d	Slot %02d of %d	Vieta %02d / %d
+Speed: %dx	Speed: %dx	Greitis: %dx
+Stretch to fill	Stretch to fill	Ištempti
+Switching output...	Switching output...	Perjungiama...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Išsaugota būsena bus pakeista
+This slot is empty	This slot is empty	Tuščia vieta
+Touch button	Touch button	Lietimo mygtukai
+Touch buttons	Touch buttons	Lietimo mygtukai
+Unassigned	Unassigned	Nepriskirta
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Neišsaugota eiga bus prarasta
+Up	Up	Aukštyn

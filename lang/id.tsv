@@ -1,0 +1,95 @@
+# Bahasa Indonesia
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  opasitas %d%%
+%s: %s	%s: %s	%s: %s
+Ardens core missing from .arduboy folder	Ardens core missing from .arduboy folder	Terjadi kesalahan. Coba lagi
+Assign action	Assign action	Tetapkan aksi
+Audio	Audio	Suara
+Back	Back	Kembali
+Back to emulator menu	Back to emulator menu	Kembali
+Cancel	Cancel	Batal
+Centre	Centre	Tengah
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Pilih fungsi tombol
+Choose a game	Choose a game	Pilih game
+Choose next overlay	Choose next overlay	Tombol berikutnya
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Pilih tombol yang tampil saat main
+Copy .hex or .arduboy files to ROMs	Copy .hex or .arduboy files to ROMs	Salin game ke: .arduboy/ROMs
+Could not load slot %02d	Could not load slot %02d	Gagal memuat: slot %02d
+Could not open this ROM	Could not open this ROM	Game tidak dapat dibuka
+Could not preserve the current game	Could not preserve the current game	Gagal menyimpan
+Could not save overlay settings	Could not save overlay settings	Gagal menyimpan
+Could not save slot %02d	Could not save slot %02d	Gagal menyimpan: slot %02d
+Crop to fill	Crop to fill	Potong penuh
+Default controls restored	Default controls restored	Kontrol diatur ulang
+Display and controls	Display and controls	Layar dan kontrol
+Done	Done	Selesai
+Down	Down	Bawah
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Seret tombol atau pilih opsi
+Empty slot	Empty slot	Slot kosong
+Emulator Menu	Emulator Menu	Menu
+Exit	Exit	Keluar
+Exit to Q2-Pod	Exit to Q2-Pod	Keluar ke Q2 Pod
+Fade +	Fade +	Opas. +
+Fade -	Fade -	Opas. -
+Fast-forward: Off	Fast-forward: Off	Maju cepat: Mati
+Fast-forward: On	Fast-forward: On	Maju cepat: Nyala
+Game audio	Game audio	Suara game
+Game audio (on)	Game audio (on)	Suara game (nyala)
+Game audio is selected	Game audio is selected	Suara game
+Game volume +	Game volume +	Suara game +
+Game volume -	Game volume -	Suara game -
+Game volume: %d%%	Game volume: %d%%	Suara game: %d%%
+Left	Left	Kiri
+Load	Load	Muat status
+Load slot %02d?	Load slot %02d?	Muat status: %02d?
+Load state	Load state	Muat status
+Loaded slot %02d	Loaded slot %02d	Dimuat: slot %02d
+Menu	Menu	Menu
+Move, resize, or fade buttons	Move, resize, or fade buttons	Pindahkan tombol
+Next	Next	Berikutnya
+Next page	Next page	Berikutnya
+Next slot	Next slot	Slot +
+Off	Off	Mati
+On	On	Nyala
+Original aspect	Original aspect	Ukuran asli
+Overwrite	Overwrite	Timpa
+Overwrite slot %02d?	Overwrite slot %02d?	Timpa: slot %02d?
+Physical buttons	Physical buttons	Tombol
+Picture: %s	Picture: %s	Gambar: %s
+Play/Pause	Play/Pause	Putar/Jeda
+Previous	Previous	Sebelumnya
+Previous game restarted after ROM error	Previous game restarted after ROM error	Game tidak dapat dibuka
+Previous page	Previous page	Sebelumnya
+Previous slot	Previous slot	Slot -
+Q2 Now Playing	Q2 Now Playing	Sedang diputar
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Suara tidak tersedia
+Q2 audio request timed out	Q2 audio request timed out	Suara tidak tersedia
+Q2 music	Q2 music	Musik Q2
+Q2 music (on)	Q2 music (on)	Musik Q2 (nyala)
+Q2 music is selected	Q2 music is selected	Musik Q2
+ROM library	ROM library	Pustaka
+Refresh	Refresh	Segarkan pustaka
+Reset controls	Reset controls	Atur ulang kontrol
+Resume	Resume	Lanjutkan
+Return	Return	Kembali
+Right	Right	Kanan
+Save	Save	Simpan
+Save state	Save state	Simpan status
+Save states	Save states	Status tersimpan
+Saved	Saved	Tersimpan
+Saved to slot %02d	Saved to slot %02d	Tersimpan: slot %02d
+Scroll and press Centre, or tap a setting.	Scroll and press Centre, or tap a setting.	Pakai roda dan Tengah, atau ketuk
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Pakai roda dan Tengah, atau ketuk
+Select	Select	Pilih
+Size +	Size +	Ukuran +
+Size -	Size -	Ukuran -
+Slot %02d of %d	Slot %02d of %d	Slot %02d / %d
+Speed: %dx	Speed: %dx	Kecepatan: %dx
+Stretch to fill	Stretch to fill	Regang penuh
+Switching output...	Switching output...	Beralih...
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Status tersimpan akan diganti
+This slot is empty	This slot is empty	Slot kosong
+Touch button	Touch button	Tombol sentuh
+Touch buttons	Touch buttons	Tombol sentuh
+Unassigned	Unassigned	Belum ditetapkan
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Kemajuan yang belum disimpan hilang
+Up	Up	Atas
